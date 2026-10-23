@@ -5,6 +5,7 @@ import numpy as np, json, os, re, shutil, subprocess, sys, datetime, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ind1_data as D
 import plan_couleur_ind1 as PC
+import photos_site_ind1 as PH
 import sections_ind1 as SC
 from shapely.geometry import Polygon, LineString
 
@@ -156,7 +157,7 @@ P.append(page('A.1', 'Situation et cadre règlementaire', f'''
  <div><div class="prof">{svg_in('profil_A.svg')}</div></div>
  <div><div class="prof">{svg_in('profil_B.svg')}</div></div>
 </div>
-<p class=note style="margin-top:1mm"><b>Profils (terrain naturel avant travaux)</b> : le <b>sol</b> (trait noir) est le RGE ALTI 1 m ; la végétation (classes 3 à 5) vient du nuage de points LiDAR HD IGN (couloir de ± 2,5 m), posée sur ce sol ; le bâti existant est dessiné en gabarits BD TOPO (emprises et hauteurs mesurées) ; le projet n'apparaît qu'en gabarit pointillé (coupe du projet : A.6). Limites : assiette FJT, lot SIDR, parcelles du cadastre. Pentes du sol — A : Δ {f1(pA['dz'])} m, {f1(abs(pA['slope']))} % bout à bout ({f1(abs(pAl.get('slope', 0)))} % dans l'assiette) · B : Δ {f1(pB['dz'])} m, {f1(abs(pB['slope']))} % bout à bout, talus de ravine compris ({f1(abs(pBl.get('slope', 0)))} % dans l'assiette). <b>Le sol LiDAR HD (classe 2, pointillé gris) est peu fiable sous la friche arborée dense</b> (fausse butte de 3 à 6 m au droit des lames) : sol de référence RGE ALTI 1 m, <b>relevé géomètre à prévoir</b>. Les RDC du projet ({f2(rdc_min)} à {f2(max(b['rdc'] for b in D.BLOCKS))} m NGR) sont calés sur ce sol.</p>
+<p class=note style="margin-top:1mm"><b>Profils (terrain naturel avant travaux)</b> : le <b>sol</b> (trait noir) est le RGE ALTI 1 m ; la végétation (classes 3 à 5) vient du nuage de points LiDAR HD IGN (couloir de ± 2,5 m), posée sur ce sol ; le bâti existant est dessiné en gabarits BD TOPO (emprises et hauteurs mesurées) ; le projet n'apparaît qu'en gabarit pointillé (coupe du projet : A.8). Limites : assiette FJT, lot SIDR, parcelles du cadastre. Pentes du sol — A : Δ {f1(pA['dz'])} m, {f1(abs(pA['slope']))} % bout à bout ({f1(abs(pAl.get('slope', 0)))} % dans l'assiette) · B : Δ {f1(pB['dz'])} m, {f1(abs(pB['slope']))} % bout à bout, talus de ravine compris ({f1(abs(pBl.get('slope', 0)))} % dans l'assiette). <b>Le sol LiDAR HD (classe 2, pointillé gris) est peu fiable sous la friche arborée dense</b> (fausse butte de 3 à 6 m au droit des lames) : sol de référence RGE ALTI 1 m, <b>relevé géomètre à prévoir</b>. Les RDC du projet ({f2(rdc_min)} à {f2(max(b['rdc'] for b in D.BLOCKS))} m NGR) sont calés sur ce sol.</p>
 </div>
 <div class="a1mid"><div class="sec wide">{TERR}<div class=cap2>Coupe territoriale des Hauts à l'océan (≈ 10 km, axe OSO → ENE), hauteurs ×3</div></div>
  <div class="txt a1t"><p><b>Lecture</b> — Mille Roches est posé à mi-pente (≈ 116 m NGR) entre les Hauts de Saint-André et le littoral ; à l'est, un talus d'une dizaine de mètres (ravine, B2u) descend vers la plaine de la Rivière du Mât. Les deux lames R+{BA['nlev'] - 1} (faîtage {f2(fa_min)} à {f2(fa_max)} m NGR) restent dans l'épannelage des collectifs voisins (SIDR R+3).</p>
@@ -175,8 +176,13 @@ P.append(page('A.2', 'Assiette foncière — division SIDR / FJT', f'''
 <div class="g2 mt"><figure><img src="plu_zonage_bh513.png"><figcaption>PLU 2025 — zonage Ue de BH 513 · planche n°2</figcaption></figure><figure><img src="heliodon.png"><figcaption>Héliodon TERLAB — ensoleillement de l'assiette</figcaption></figure></div>
 </div></div>'''))
 
-# ── A.3 scénario retenu (plan à gauche, principe, chiffres clés, petites vues)
-P.append(page('A.3', 'Scénario retenu — deux lames et parking en haut de parcelle', '''
+# ── A.3 / A.4 analyse du site : reportage photographique de Pierre (photos_site_ind1.py : plan de repérage calé sur l'orthophoto, vignettes, lecture du site) ──
+PHS = PH.build()
+P.append(page('A.3', 'Analyse du site — reportage photographique (1/2)', PHS['body1'], 'phpage'))
+P.append(page('A.4', 'Analyse du site — reportage photographique (2/2) et lecture du site', PHS['body2'], 'phpage'))
+
+# ── A.5 scénario retenu (plan à gauche, principe, chiffres clés, petites vues)
+P.append(page('A.5', 'Scénario retenu — deux lames et parking en haut de parcelle', '''
 <div class="g2 w60"><div class="fig white"><img src="pieces/plan-masse.svg"><div class="cap">Scénario retenu — plan masse coté (BVE)</div></div>
 <div class="txt"><h3>Principe</h3><p>Deux lames R+%d à coursives, orientées nord-nord-est / sud-sud-ouest, tenues à distance du lot SIDR, autour d'une <b>cour plantée</b> réservée aux résidents. Le <b>stationnement</b> est regroupé en haut de parcelle, à 1,5 m des limites, desservi depuis le chemin à l'est ; les deux lames se prolongent au-dessus de ce parking (A' et B', sur poteaux) jusqu'à leurs escaliers et ascenseurs, reliés par une passerelle.</p>
 <ul><li><b>Bât. A</b> (est) : micro-crèche au RDC (entrée à l'est, jardin de %s m²), services FJT et salle collective au sud ; logements aux étages.</li>
@@ -186,44 +192,44 @@ P.append(page('A.3', 'Scénario retenu — deux lames et parking en haut de parc
 <h3>Chiffres clés</h3>%s
 <div class="g2 mt"><figure><img src="parking-nano-1.png"><figcaption>Depuis l'accès véhicules — stationnement sous A' et B' (image d'ambiance)</figcaption></figure><figure><img src="cour-nano-1.png"><figcaption>La cour entre les lames (image d'ambiance)</figcaption></figure></div></div></div>''' % (BA['nlev'] - 1, sep(creche_ext), KV)))
 
-# ── A.4 plan masse coloré (même gabarit pour la variante R+2, A.9)
+# ── A.6 plan masse coloré (même gabarit pour la variante R+2, A.11)
 def plan_page(num, title, svg_path, pc, fsrc, note_scen):
     src_txt = {'sonde-clotures': "clôtures d'après la sonde des clôtures du FJT final (cloture-fjt-resultat.json), en attendant leur export dans result.json", 'planche': "clôtures d'après le projet BVE"}.get(fsrc, 'clôtures indicatives')
     return page(num, title, '''
 <div class="planrow"><div class="plancol">%s</div>%s</div>
 <p class=note>Orthophoto IGN (Géoplateforme, 2026) · repère maquette, RGR92 UTM 40S · échelle 1/500 sur A3 (barre graphique : 20 m) · %s d'après la sonde BVE · voisins SIDR d'après le PC (NKN, sept. 2026) · %s · fonctions et teintes des espaces : catalogue USAGES de BVE.</p>''' % (inline(svg_path), pc['legend'], note_scen, src_txt), 'planpage')
-P.append(plan_page('A.4', 'Plan masse coloré — 1/500', os.path.join(OUT, 'plan_couleur.svg'), pc_info, FSRC, 'lames et prolongements sur poteaux'))
+P.append(plan_page('A.6', 'Plan masse coloré — 1/500', os.path.join(OUT, 'plan_couleur.svg'), pc_info, FSRC, 'lames et prolongements sur poteaux'))
 
-# ── A.5 plans RDC et étage courant (+ logements types)
+# ── A.7 plans RDC et étage courant (+ logements types)
 todo5 = ''
 if studio_ecarts:
     todo5 = '<p class=warn><b>TODO — plans de cellules à régénérer</b> : %s. Les plans ci-dessus ne sont pas encore conformes au programme du tableau de surfaces.</p>' % ' ; '.join(studio_ecarts)
 t1b_fig = img('pieces/appartement-T1bis.svg', 'T1 bis') if os.path.exists(os.path.join(OUT, 'pieces', 'appartement-T1bis.svg')) else '<div class="todo">TODO — plan type du T1 bis (%d au programme) : pièce absente de la planche</div>' % nT1b
-P.append(page('A.5', 'Rez-de-chaussée et étage courant', '''
+P.append(page('A.7', 'Rez-de-chaussée et étage courant', '''
 <div class="g2 eq"><figure class="pl"><img src="pieces/plan-RDC.svg"><figcaption>Rez-de-chaussée (± 0,00 : %s à %s m NGR) — communs FJT, micro-crèche, pôle MLE, salle collective ; parking sous A' et B'</figcaption></figure>
 <figure class="pl"><img src="pieces/plan-R1.svg"><figcaption>Étage courant, R+1 (+ 3,00) — logements en travées, coursives sur la cour</figcaption></figure></div>
 <div class="types3 mt"><figure><img src="pieces/appartement-T1s.svg"><figcaption>T1 (cible %s m²)</figcaption></figure>%s<figure><img src="pieces/appartement-T2.svg"><figcaption>T2 (cible %s m²)</figcaption></figure></div>%s
 <p class=note>Plans de la planche BVE, recadrés sur les bâtiments (échelle ≈ 1/250) ; trame 0,30 m ; profondeur utile 5,70 m ; varangue 1,20 m sur l'extérieur pour chaque logement.</p>''' % (f2(rdc_min), f2(max(b['rdc'] for b in D.BLOCKS)), '%.0f' % c1, t1b_fig, '%.0f' % c2, todo5), 'plans'))
 
-# ── A.6 coupes et façades urbaines
-P.append(page('A.6', 'Coupes et façades urbaines', '''
+# ── A.8 coupes et façades urbaines
+P.append(page('A.8', 'Coupes et façades urbaines', '''
 <div class="sec"><div class="cap">Coupe AA — transversale au droit des deux lames (regard vers le nord-nord-est) · lot SIDR à gauche (ouest), chemin Mille Roches à droite (est)</div>%s</div>
 <div class="sec"><div class="cap">Façade urbaine est — depuis le chemin Mille Roches (regard vers l'ouest-nord-ouest) · lames A et B en premier plan, A' et B' sur poteaux au fond</div>%s</div>
 <div class="sec"><div class="cap">Façade urbaine sud — depuis le chemin Mille Roches (regard vers le nord)</div>%s</div>
 <p class=note>Terrain naturel : maillage de la maquette (IGN RGE ALTI / LiDAR HD), trait fort · bâti existant : IGN BD TOPO (hauteurs mesurées), voisins SIDR d'après le PC, trait gris selon la profondeur · arbres : LiDAR HD, %d abattus ôtés · projet : RDC %s à %s m NGR, niveaux de %s m, toitures 4 pans 22°, débord 0,80 m · cotes en m NGR · %s.</p>''' % (
     inline(os.path.join(OUT, 'coupe_AA.svg')), inline(os.path.join(OUT, 'facade_est.svg')), inline(os.path.join(OUT, 'facade_sud.svg')), felled, f2(rdc_min), f2(max(b['rdc'] for b in D.BLOCKS)), f2(BA['hEtage']), ('façades en élévation au trait noir et blanc, projetées depuis le GLB détaillé de la maquette (arêtes vives seulement ; vitrages en gris, toitures hachurées dans le sens de la pente)' if SC.GL.has_detail() else 'baies indicatives (travée 3,60 m)')), 'sections'))
 
-# ── A.7 vues (emplacements réservés)
+# ── A.9 vues (emplacements réservés)
 def vue(src, cap, cls='', pos='center'):
     return '<figure class="%s"><div class="vimg"><img src="%s" style="object-position:%s"></div><figcaption>%s</figcaption></figure>' % (cls, src, pos, cap)
-P.append(page('A.7', 'Vues', '''
+P.append(page('A.9', 'Vues', '''
 <div class="persp">%s%s%s</div>
 <p class=note>Vues de la maquette 3D BVE (IGN BD TOPO, RGE ALTI, LiDAR HD, orthophoto IGN), volumétries indicatives. Images d'ambiance générées (Leonardo, Nano Banana) à partir des vues de base de la maquette détaillée, contrôlées avant génération (baies, varangues, coursives, toitures 4 pans, RDC réel, clôtures) : matériaux et ambiance indicatifs.</p>''' % (
     vue('aerienne-nano-1.png', 'Vue aérienne depuis le sud-ouest — les deux lames, le stationnement en haut de parcelle, la cour plantée', 'big'),
     vue('rue-nano-1.png', 'Depuis le chemin Mille Roches — clôture sur voie, entrée piétonne'),
     vue('cour-nano-1.png', 'La cour entre les lames — coursives, passerelles, clôture ajourée de la cour')), 'vues'))
 
-# ── A.8 surfaces et vigilance
+# ── A.10 surfaces et vigilance
 def niveau_dest(n):
     parts = (['Logements'] if n['logements'] else []) + sorted({a['group'] for a in n['annexes']}, key=lambda g: g)
     if n.get('parking'): parts = ['Rez-de-chaussée sur poteaux — stationnement']
@@ -292,7 +298,7 @@ if _lg:
     vig.append('<li><b>Circulations</b> : %s passage(s) de raccord coursive / palier sous la largeur libre de %s m (minimum %s m) : à élargir ou à valider avec le bureau de contrôle.</li>' % (_n.group(1) if _n else '?', f2(float(_s.group(1))) if _s else '1,20', f2(min(_v)) if _v else '?'))
 if FSRC == 'sonde-clotures': vig.append('<li><b>Clôtures</b> : %s ml au total (grillage-haie sur les limites et dans la cour, grille sur bahut sur la voie). Zone B3 : transparence hydraulique à vérifier sur la grille à bahut ; tracé issu de la sonde des clôtures, à relire dans result.json (TODO).</li>' % sep(sum(D.poly_len(f['pts']) for f in fences)))
 elif not fences: vig.append('<li><b>Clôtures et espaces extérieurs</b> (TODO) : tracé et métré à reprendre depuis le projet BVE.</li>')
-P.append(page('A.8', 'Tableau de surfaces et points de vigilance', '''
+P.append(page('A.10', 'Tableau de surfaces et points de vigilance', '''
 <div class="g2 w60"><div><h3>Programme par bâtiment et par niveau</h3><table class=grid><tr><th>Bât.</th><th>Niveau</th><th>Destination</th><th>T1</th><th>T1 bis</th><th>T2</th><th>Logements</th><th>SHAB m²</th><th>Annexes SU m²</th><th>SDP m²</th></tr>%s</table>
 <h3 class=mt>Synthèse</h3>%s<div class=mt>%s</div>
 <p class=note>SHAB : surface habitable ; SU annexes : communs FJT, micro-crèche, pôle MLE ; SDP : pré-dimensionnement ±10 %% (coursives hors SDP). Source : sonde BVE « opération collective », projet %s.</p></div>
@@ -300,7 +306,7 @@ P.append(page('A.8', 'Tableau de surfaces et points de vigilance', '''
 <h3>Suite proposée</h3><ul><li>Réunion Ville / SEMAC / SIDR sur l'évolution du PLU.</li><li>Plans types T1, T1 bis et T2 calés sur le programme.</li><li>Estimation des travaux et montage (LLTS, FSE, bonus EPFR).</li><li>Perspectives d'ambiance contrôlées pour la présentation aux élus.</li></ul></div></div>''' % (
     rows, synt2, synth, D.PJ.get('cartouche', {}).get('dossier', ''), ''.join(vig)), 'surf'))
 
-# ── Variante R+2 (appel client du 22/10) : A.9 plan masse coloré, A.10 tableau de surfaces et comparaison avec le scénario retenu ──
+# ── Variante R+2 (appel client du 22/10) : A.11 plan masse coloré, A.12 tableau de surfaces et comparaison avec le scénario retenu ──
 # Même chaîne que le scénario retenu : D.Scen(planche) → plan_couleur_ind1.build(…, S) ; les chiffres viennent des result.json / pcmi.json des deux planches.
 PL_R2 = os.environ.get('FJT_PLANCHE_R2', 'C:/GITHUB/code-runner/docs/bve-pro/planches/standre-bh513-fjt-r2')
 S2 = D.Scen(PL_R2)
@@ -357,10 +363,10 @@ cmp_rows = ''.join([
     cmp_row('Nombre d\'espaces', len(f_ret['esp']), len(f_var['esp']))])
 cmp_html = '<table class=cmp><tr><th>Critère</th><th>Scénario retenu R+%d</th><th>Variante R+%d</th><th>Écart</th></tr>%s</table>' % (f_ret['nlev'] - 1, f_var['nlev'] - 1, cmp_rows)
 
-# A.9 : plan masse coloré de la variante
-P.append(plan_page('A.9', 'Variante R+%d — plan masse coloré 1/500' % (f_var['nlev'] - 1), os.path.join(OUT, 'plan_couleur_r2.svg'), pc2, 'planche', 'lames R+%d, parking du haut seul' % (f_var['nlev'] - 1)))
+# A.11 : plan masse coloré de la variante
+P.append(plan_page('A.11', 'Variante R+%d — plan masse coloré 1/500' % (f_var['nlev'] - 1), os.path.join(OUT, 'plan_couleur_r2.svg'), pc2, 'planche', 'lames R+%d, parking du haut seul' % (f_var['nlev'] - 1)))
 
-# A.10 : tableau de surfaces de la variante, comparaison, commentaire
+# A.12 : tableau de surfaces de la variante, comparaison, commentaire
 V2, T2_, F2_ = S2.V, S2.T, S2.F
 v_t1, v_t1b, v_t2 = (T2_['logements'].get(k, 0) for k in ('T1', 'T1bis', 'T2'))
 rows2 = surf_rows(F2_, T2_['nLogts'], v_t1, v_t1b, v_t2, T2_['shab'], T2_['suAnnexes'], T2_['sdp'])
@@ -380,14 +386,14 @@ txt_change = ('<h3>Ce qui change</h3><ul>'
 txt_plafond = ('<h3>Ce qui plafonne</h3><p>Le <b>stationnement n\'est pas limitant</b> : %d places pour un besoin de %d (%d en excédent). Ce sont <b>l\'enveloppe constructible</b> (%s m² pour une assiette de %s m², emprise bâtie %s m², soit %d %% de l\'enveloppe) et <b>la longueur des lames</b> (Bât. A %s m, Bât. B %s m, profondeur %s m) qui bornent le nombre de logements (reculs 3 / 4 / 4 m, hors B2u).</p>') % (
     f_var['places'], f_var['need'], f_var['places'] - f_var['need'], sep(f_var['env']), sep(f_var['lot']), sep(f_var['emprise']), round(100 * f_var['emprise'] / f_var['env']),
     f1(a_len), f1(b_len), f1(S2.BLOCKS[0]['depth']))
-P.append(page('A.10', 'Variante R+%d — tableau de surfaces et comparaison' % (f_var['nlev'] - 1), '''
+P.append(page('A.12', 'Variante R+%d — tableau de surfaces et comparaison' % (f_var['nlev'] - 1), '''
 <div class="g2 w60"><div><h3>Variante R+%d : programme par bâtiment et par niveau</h3><table class=grid><tr><th>Bât.</th><th>Niveau</th><th>Destination</th><th>T1</th><th>T1 bis</th><th>T2</th><th>Logements</th><th>SHAB m²</th><th>Annexes SU m²</th><th>SDP m²</th></tr>%s</table>
 <p class=note>SHAB : surface habitable ; SU annexes : communs FJT et locaux techniques ; SDP : pré-dimensionnement ±10 %% (coursives hors SDP). Source : sonde BVE « opération collective », projet %s.</p></div>
 <div><h3>Scénario retenu et variante : comparaison</h3>%s</div></div>
 <div class="g2 mt cmpTxt"><div class=txt>%s</div><div class=txt>%s</div></div>''' % (
     f_var['nlev'] - 1, rows2, S2.PJ.get('cartouche', {}).get('dossier', ''), cmp_html, txt_change, txt_plafond), 'surf'))
 
-# ── A.11 Variante R+2 : plans RDC / R+1 et images (planche standre-bh513-fjt-r2) ──
+# ── A.13 Variante R+2 : plans RDC / R+1 et images (planche standre-bh513-fjt-r2) ──
 srcs2 = [os.path.join(S2.PIECES, 'dessin-v1-niveau-%s.svg' % n) for n in ('RDC', 'R1')]
 crop_json2 = os.path.join(OUT, '_crop_r2.json')
 subprocess.run([NODE, os.path.join(HERE, 'crop_bbox.cjs'), crop_json2] + srcs2, check=True, timeout=120)
@@ -399,14 +405,14 @@ def cropped2(src, name, margin=55):
 cropped2(srcs2[0], 'plan-RDC-r2.svg', 125); cropped2(srcs2[1], 'plan-R1-r2.svg')
 for f_, n_ in (('aerienne-nano-1', 'r2-aerienne-nano-1.png'), ('base-rue', 'r2-base-rue.png'), ('base-parking', 'r2-base-parking.png')): shutil.copy(os.path.join(PL_R2, 'pers', f_ + '.png'), os.path.join(OUT, n_))
 nlv2 = f_var['nlev'] - 1; rdc2 = [b['rdc'] for b in S2.BLOCKS]
-P.append(page('A.11', 'Variante R+%d — plans et images' % nlv2, f'''
+P.append(page('A.13', 'Variante R+%d — plans et images' % nlv2, f'''
 <div class="a11"><div class="a11p"><figure class="pl"><img src="pieces/plan-RDC-r2.svg"><figcaption>Variante R+{nlv2} — rez-de-chaussée (± 0,00 : {f2(min(rdc2))} à {f2(max(rdc2))} m NGR)</figcaption></figure>
 <figure class="pl"><img src="pieces/plan-R1-r2.svg"><figcaption>Variante R+{nlv2} — étage courant, R+1 (+ 3,00)</figcaption></figure></div>
 <div class="a11i"><figure class="big"><div class="vimg"><img src="r2-aerienne-nano-1.png"></div><figcaption>Vue aérienne de la variante R+{nlv2}, avec le jardin (image d'ambiance générée à partir de la maquette 3D)</figcaption></figure>
 <div class="g2"><figure><img src="r2-base-rue.png"><figcaption>Maquette 3D BVE — depuis la rue</figcaption></figure><figure><img src="r2-base-parking.png"><figcaption>Maquette 3D BVE — le parking</figcaption></figure></div></div></div>
 <p class=note>Plans de la planche BVE de la variante R+{nlv2} (recadrés, échelle ≈ 1/250) ; vues de la maquette 3D détaillée (IGN BD TOPO, RGE ALTI, orthophoto IGN), volumétries indicatives.</p>''', 'plans'))
 
-# ── A.12 Circulations : cartes de chaleur (plan de masse, R+1) lues dans la planche (pieces/circulations-{chaleur,pmr}-*.svg, result.json → circulationsOperation) ──
+# ── A.14 Circulations : cartes de chaleur (plan de masse, R+1) lues dans la planche (pieces/circulations-{chaleur,pmr}-*.svg, result.json → circulationsOperation) ──
 # 3 colonnes : scénario retenu (chemin le plus court), scénario retenu (parcours PMR, ascenseur seul), variante R+2 (chemin le plus court ; sans ascenseur, pas de carte PMR)
 import circ_crop as CC
 def circ_files(S, tag, kind='chaleur'):
@@ -487,14 +493,14 @@ txt12 = ('<p><b>Lecture.</b> L\'entrée PMR de référence est l\'entrée FJT, a
     (' (rampe de %s m)' % f1(next(r for (u, _, _, _), r in rampes_groupes(Cr) if u == 'crèche')['longueur'])) if any(u == 'crèche' for (u, _, _, _), _ in rampes_groupes(Cr)) else '',
     'requis' if asc_r.get('requis') else 'facultatif', max(b['niveauHaut'] for b in asc_r['blocs']), asc_r.get('present', 0),
     'requis' if asc_v.get('requis') else 'facultatif', max(b['niveauHaut'] for b in asc_v['blocs']), asc_v.get('present', 0))
-P.append(page('A.12', 'Circulations — cartes de chaleur', '''
+P.append(page('A.14', 'Circulations — cartes de chaleur', '''
 <div class="circ"><div class="cgrid3">%s%s%s%s%s%s</div>
 <div class="g3t mt">%s%s%s</div><div class="txt mt">%s</div></div>''' % (
     circ_fig(cf_ret.get('masse'), 'Plan de masse — scénario retenu R+3, chemin le plus court'), circ_fig(cf_pmr.get('masse'), 'Plan de masse — scénario retenu R+3, parcours PMR (ascenseur seul)'), circ_fig(cf_var.get('masse'), 'Plan de masse — variante R+2, chemin le plus court'),
     circ_fig(cf_ret.get('R1'), 'Étage R+1 — retenu, chemin le plus court'), circ_fig(cf_pmr.get('R1'), 'Étage R+1 — retenu, parcours PMR'), circ_fig(cf_var.get('R1'), 'Étage R+1 — variante R+2'),
     circ_table(D, 'Retenu R+3 — %d logements, chemin le plus court' % D.T['nLogts']), pmr_table(D, 'Retenu R+3 — parcours PMR') or '<div></div>', circ_table(S2, 'Variante R+2 — %d logements (sans ascenseur : pas de parcours PMR)' % S2.T['nLogts']), txt12), 'circp'))
 
-# ── A.13 Accès véhicules et piétons : cartes de chaleur des accès (pieces/acces-chaleur-*.svg) et résumé result.json → accesChaleur ──
+# ── A.15 Accès véhicules et piétons : cartes de chaleur des accès (pieces/acces-chaleur-*.svg) et résumé result.json → accesChaleur ──
 def acces_file(S, tag, n):
     src = os.path.join(S.PIECES, 'acces-chaleur-%s.svg' % n)
     if not os.path.exists(src): return None
@@ -525,7 +531,7 @@ txt13 = ('<p><b>Lecture.</b> Un seul portail, à l\'est, dessert tout le station
          'une liaison entre le stationnement et les halls est estimée (tireté) et reste à tracer au plan. Piétons et véhicules partagent %s m d\'allée de parking ; aucune allée ne traverse une voie.</p>') % (
     ares(Ar, 'desservies'), sep(cs_r['longueur']) if cs_r else '?', ares(Ar, 'directes'), ares(Av, 'places'),
     ares(Ar, 'pieton', 'allees'), ares(Ar, 'pieton', 'logements'), f1(ares(Ar, 'pieton', 'distMax') or 0), f1((Ar.get('conflits') or [{'longueur': 0}])[0]['longueur']))
-P.append(page('A.13', 'Accès véhicules et piétons — cartes de chaleur', '''
+P.append(page('A.15', 'Accès véhicules et piétons — cartes de chaleur', '''
 <div class="a13"><div class="cgrid2">%s%s%s%s</div><div class="a13r"><table class=cmp><tr><th style="text-align:left">Critère</th><th>Scénario retenu R+3</th><th>Variante R+2</th></tr>%s</table><div class="txt mt">%s</div>
 <p class=note>Plus court chemin du portail à chaque place, et de chaque place aux halls ; vitesse de marche 1,2 m/s ; tireté : tracé estimé. Seuils à valider par Mathias (23/10/2026). Source : sonde BVE, résumé accesChaleur.</p></div></div>''' % (
     acces_fig(af['veh'], 'Scénario retenu — accès véhicules (places desservies au-delà de chaque tronçon)'), acces_fig(af['pie'], 'Scénario retenu — accès piétons (logements desservis)'),
@@ -550,6 +556,7 @@ footer .ef{width:100mm}
 .ok{color:#2e8b2e;font-size:10pt}.ko{color:#c62828;font-size:10pt}.chk{color:#b35d00;font-size:7pt}
 .surf .grid{font-size:9pt}.surf .grid td,.surf .grid th{padding:1.1mm 1.4mm}.surf .grid th{font-size:9pt}.grid tr.sub td{background:#eef6e8;font-weight:600}.surf .txt{font-size:10pt}
 '''
+CSS += PHS['css']
 html = '<!doctype html><html lang=fr><head><meta charset=utf-8><title>Faisabilité Opération Mille Roches BH 513 — ind 1</title><style>%s</style></head><body>%s</body></html>' % (CSS, ''.join(P))
 html_path = os.path.join(OUT, 'rapport.html'); open(html_path, 'w', encoding='utf-8').write(html)
 print('pages', len(P), '| logts', N, T['logements'], '| SHAB', shab, '| SDP', sdp, '| emprise', empr, '| places', NPL, '| clôtures', len(fences), '| écarts studios', studio_ecarts)
