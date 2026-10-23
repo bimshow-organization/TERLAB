@@ -119,7 +119,7 @@ def build(out_svg, ortho_name='plan_ortho.jpg', S=D):
             E.append(txt(c.x, c.y, bl['name'].replace('Bât. ', 'Bât. ').replace(' (sur parking)', '') + ' sur poteaux', 1.15, weight=500, rot=ang if abs(ang) < 90 else ang + 180))
     for p in S.V.get('parks', []):
         if p.get('places', 0) >= 10:
-            c = Polygon(p['poly']).centroid; E.append(txt(c.x, c.y, 'P · %d places' % p['places'], 1.5, color='#fff', halo='#222', rot=0))
+            c = Polygon(p['poly']).centroid; E.append(txt(c.x, c.y, 'P · %d places' % (len(p['stalls']) if p.get('stalls') else p['places']), 1.5, color='#fff', halo='#222', rot=0))
     # clôtures par type (grillage-haie, grille-bahut-haie) et ouvertures (portillons, battants)
     STY = {'grillage-haie': ('#7cc96a', '#1f4d1f', 0.30, None), 'grille-bahut-haie': ('#7cc96a', '#3a2f28', 0.75, '0.9 0.7')}
     for f in FEN:
@@ -167,7 +167,7 @@ def build(out_svg, ortho_name='plan_ortho.jpg', S=D):
             (sw('<line x1="1" y1="4" x2="13" y2="4" stroke="#ffe29a" stroke-width="0.8" stroke-dasharray="2 1.4"/>'), 'enveloppe constructible'),
             (rect('#d9853b', 'fill-opacity="0.75" stroke="#2b1a0c" stroke-width="0.5"'), 'lames A et B, R+%d, toiture 4 pans' % (S.BLOCKS[0]['nlev'] - 1)),
             (rect('#e9c9a6', 'stroke="#2b1a0c" stroke-width="0.5" stroke-dasharray="1.6 1"'), "prolongements A' et B' sur poteaux"),
-            (rect('#3d3d3d', 'fill-opacity="0.6"'), 'stationnement (%d pl.)' % S.V['parkTotal']),
+            (rect('#3d3d3d', 'fill-opacity="0.6"'), 'stationnement (%d pl.)' % S.places),
             (rect('#6f8fd8', 'fill-opacity="0.5" stroke="#1d3c8c" stroke-width="0.5"'), 'lot SIDR (PC NKN)'),
             (rect('url(#b2uL)', 'stroke="#e23b2e" stroke-width="0.5"'), 'B2u (+1 m), inconstructible'),
             (sw('<g stroke="#e23b2e" stroke-width="0.9"><line x1="4" y1="1.5" x2="10" y2="6.5"/><line x1="4" y1="6.5" x2="10" y2="1.5"/></g>'), 'arbre abattu (%d)' % len(felled))]),

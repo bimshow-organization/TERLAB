@@ -63,6 +63,15 @@ class Scen:
         self.ORIGIN = self.Q['origin']; self.ALT0 = self.Q['alt0']
         self.BLOCKS = self.Q['blocks']            # empreintes, ngfSol, ngfFaitage (= égout), nlev, hEtage, az, len, depth
         self.LOT = self.Q['lot']; self.ENV = self.Q['env']['env']
+        # places : emplacements réellement dessinés (le champ parkTotal compte les places déclarées par bande, qui peuvent excéder les cases tracées)
+        parks = self.V.get('parks') or []
+        self.places_kind = {}
+        for pk in parks: self.places_kind[pk.get('kind')] = self.places_kind.get(pk.get('kind'), 0) + (len(pk['stalls']) if pk.get('stalls') else pk['places'])
+        self.places = sum(self.places_kind.values()); self.places_declarees = self.V['parkTotal']
+        self.acces = self.R.get('accesChaleur') or {}
+        ap = (self.acces.get('resume') or {}).get('places')
+        if self.places != self.places_declarees or (ap is not None and ap != self.places):
+            print('  ATTENTION places : %d dessinées, %d déclarées (parkTotal), %s dans accesChaleur' % (self.places, self.places_declarees, ap))
         for b in self.BLOCKS:
             b['egout'] = b['ngfFaitage']                      # le champ « ngfFaitage » du projet est la cote d'égout (sol + nlev × hEtage)
             b['faitage'] = self.faitage(blk_key(b['name'])) or self.faitage(blk_key(b['name'].replace('’ (sur parking)', '')))
@@ -167,5 +176,6 @@ class Scen:
 _S = Scen(PL, repli_clotures=True)
 PIECES, R, Q, PJ, V, F, T, LG = _S.PIECES, _S.R, _S.Q, _S.PJ, _S.V, _S.F, _S.T, _S.LG
 ORIGIN, ALT0, BLOCKS, LOT, ENV = _S.ORIGIN, _S.ALT0, _S.BLOCKS, _S.LOT, _S.ENV
+places, places_kind, acces = _S.places, _S.places_kind, _S.acces
 jload, piece_text, faitage, terrain = _S.jload, _S.piece_text, _S.faitage, _S.terrain
 find_fences, studios_status, scenario_fences = _S.find_fences, _S.studios_status, _S.scenario_fences

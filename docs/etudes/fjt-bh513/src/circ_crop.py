@@ -23,15 +23,19 @@ def crop(src, dst, pad=10):
             if abs(r - 252) + abs(g - 252) + abs(bl - 250) > 12: x0 = min(x0, x); y0 = min(y0, y); x1 = max(x1, x); y1 = max(y1, y)
     dx0, dy0, dx1, dy1 = x0 / Z - pad, y0 / Z - pad, x1 / Z + pad, y1 / Z + pad
     # 2. légende : de l'élément « legende-degrade » (moins son titre) jusqu'au cartouche, qui est supprimé
-    m = re.search(r'<rect class="legende-degrade"[^>]*? y="([\d.]+)"', s) or re.search(r'<rect[^>]*? y="([\d.]+)"[^>]*class="legende-degrade"', s)
-    ry = float(m.group(1)); i_leg = m.start()
     i_tit = s.rfind('<rect ', 0, s.rindex('</svg>'))      # cartouche interne (dernier rectangle) : supprimé
-    assert ('Carte de chaleur' in s[i_tit:i_tit + 500] or 'Parcours PMR' in s[i_tit:i_tit + 500])
+    assert any(k in s[i_tit:i_tit + 500] for k in ('Carte de chaleur', 'Parcours PMR'))
+    if 'class="plan-acces-chaleur"' in s:                  # cartes d'accès : la légende commence juste après les <defs>, jusqu'au cartouche
+        i_leg = s.index('</defs>') + len('</defs>'); ty = float(re.search(r' y="([\d.]+)"', s[i_tit:]).group(1))
+        ry, leg_w = None, 925
+    else:                                                  # cartes de circulation : de l'élément « legende-degrade » jusqu'au cartouche
+        m = re.search(r'<rect class="legende-degrade"[^>]*? y="([\d.]+)"', s) or re.search(r'<rect[^>]*? y="([\d.]+)"[^>]*class="legende-degrade"', s)
+        ry = float(m.group(1)); i_leg = m.start(); leg_w = 640
     head, legend = s[:i_leg], s[i_leg:i_tit]
     head = head.replace(fr.group(0), '')
-    ly0, ly1 = ry - 16, ry + 52                      # bande de la légende : titre du dégradé → dernière ligne
+    ly0, ly1 = (fy + fh + 4, ty - 4) if ry is None else (ry - 16, ry + 52)   # bande de la légende
     dy = ly0 - dy1 + 0                               # remontée de la légende contre le dessin
-    X0 = min(dx0, fx + 4); X1 = max(dx1, fx + 640); Hh = dy1 - dy0 + (ly1 - ly0) + 4
+    X0 = min(dx0, fx + 4); X1 = max(dx1, fx + leg_w); Hh = dy1 - dy0 + (ly1 - ly0) + 4
     out = head + '<g transform="translate(0,%.2f)">%s</g></svg>' % (-dy, legend)
     out = re.sub(r'viewBox="[^"]+" width="[^"]+" height="[^"]+"', 'viewBox="%.1f %.1f %.1f %.1f"' % (X0, dy0, X1 - X0, Hh), out, 1)
     open(dst, 'w', encoding='utf-8').write(out)
