@@ -107,14 +107,18 @@ def build(out_svg, ortho_name='plan_ortho.jpg', S=D):
     # étiquettes de lames (nombre de logements lus dans fit.batiments)
     byname = {x['name']: x for x in S.F['batiments']}
     for bl in S.BLOCKS:
-        if 'parking' in bl['name']: continue
+        if 'parking' in bl['name'] or 'cage' in bl['name']: continue   # une cage seule (sans logement) n'a pas d'étiquette de lame
         pg = Polygon(bl['fp']); c = pg.centroid; ang = bl['az'] - 90
         nb = byname.get(bl['name'], {}).get('totaux', {}); n = nb.get('nLogts', 0)
         sp = byname.get(bl['name'] + '’ (sur parking)', {}).get('totaux', {}).get('nLogts', 0)
         lab = 'BÂT. %s · R+%d · %d logements' % (bl['name'][-1], bl['nlev'] - 1, n + sp)
         E.append(txt(c.x, c.y, lab, 1.7, rot=ang if abs(ang) < 90 else ang + 180))
     for bl in S.BLOCKS:
-        if 'parking' in bl['name']:
+        if 'parking' in bl['name'] and bl['name'].startswith('Bât. C'):
+            c = Polygon(bl['fp']).centroid; ang = bl['az'] - 90; lg = byname.get(bl['name'], {}).get('totaux', {}).get('logements', {})
+            lab = 'Bât. C · R+%d sur parking · %s' % (bl['nlev'] - 1, ' + '.join('%d %s' % (v, k.replace('T1bis', 'T1 bis')) for k, v in lg.items() if v))
+            E.append(txt(c.x, c.y, lab, 1.45, weight=700, rot=ang if abs(ang) < 90 else ang + 180))
+        elif 'parking' in bl['name']:
             c = Polygon(bl['fp']).centroid; ang = bl['az'] - 90
             E.append(txt(c.x, c.y, bl['name'].replace('Bât. ', 'Bât. ').replace(' (sur parking)', '') + ' sur poteaux', 1.15, weight=500, rot=ang if abs(ang) < 90 else ang + 180))
     for p in S.V.get('parks', []):

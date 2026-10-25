@@ -1,0 +1,26 @@
+{
+ "C:/GITHUB/code-runner/docs/bve-pro/planches/standre-bh513-fjt-r2-blocc\\pieces\\dessin-v1-niveau-RDC.svg": {
+  "x0": 195.73089599609375,
+  "y0": 218.23631286621094,
+  "x1": 748.4580078125,
+  "y1": 713.6994018554688,
+  "vb": [
+   0,
+   0,
+   1018,
+   1013
+  ]
+ },
+ "C:/GITHUB/code-runner/docs/bve-pro/planches/standre-bh513-fjt-r2-blocc\\pieces\\etage-type-blocC.svg": {
+  "x0": 196.67059132116856,
+  "y0": 218.7572955102375,
+  "x1": 748.2869725046405,
+  "y1": 713.750535008656,
+  "vb": [
+   421.1000061035156,
+   186.89999389648438,
+   385.8999938964844,
+   353.8999938964844
+  ]
+ }
+}

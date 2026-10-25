@@ -16,6 +16,12 @@ os.makedirs(os.path.join(OUT, 'pieces'), exist_ok=True)
 TODAY = datetime.date.today(); DATE = TODAY.strftime('%d/%m/%Y')
 MOIS = ['JANVIER', 'FÉVRIER', 'MARS', 'AVRIL', 'MAI', 'JUIN', 'JUILLET', 'AOÛT', 'SEPTEMBRE', 'OCTOBRE', 'NOVEMBRE', 'DÉCEMBRE'][TODAY.month - 1]
 IND = 'ind 1 — scénario retenu · document de travail'
+def _cp(src, dst):
+    """Copie tolérante : si la destination est verrouillée (image ouverte dans Photos, OSError 22/13), on garde la copie existante et on le signale."""
+    try: shutil.copy(src, dst)
+    except OSError as e:
+        if os.path.exists(dst): print('  ATTENTION copie impossible (%s), copie existante conservée : %s' % (e.errno, dst))
+        else: raise
 NODE = 'node'; SHOT = os.path.join(HERE, 'shot.cjs')
 
 # ── données dérivées de la planche ──
@@ -40,14 +46,14 @@ pmr_have, pmr_need = (V.get('pmr') or {}).get('total', 0), (V.get('pmr') or {}).
 FEN, FESP, FSRC = D.scenario_fences(); fences = FEN; studio_ecarts = D.studios_status()
 
 # ── copies de ressources ──
-for f in ['semac.jpg', 'plu_zonage_bh513.png']: shutil.copy(os.path.join(OLD, f), os.path.join(OUT, f))
-for f in ['situation-quartier.jpg', 'situation-commune.jpg', 'situation.jpg']: shutil.copy(os.path.join(PL, 'situation', f), os.path.join(OUT, f))
-shutil.copy(os.path.join(PL, 'img', '07-heliodon.png'), os.path.join(OUT, 'heliodon.png'))
+for f in ['semac.jpg', 'plu_zonage_bh513.png']: _cp(os.path.join(OLD, f), os.path.join(OUT, f))
+for f in ['situation-quartier.jpg', 'situation-commune.jpg', 'situation.jpg']: _cp(os.path.join(PL, 'situation', f), os.path.join(OUT, f))
+_cp(os.path.join(PL, 'img', '07-heliodon.png'), os.path.join(OUT, 'heliodon.png'))
 import clean_views
-for f in ['aerienne-nano-1', 'rue-nano-1', 'cour-nano-1', 'parking-nano-1']: shutil.copy(os.path.join(PL, 'pers', f + '.png'), os.path.join(OUT, f + '.png'))   # perspectives Nano Banana retenues par Mathias (22/10), depuis les vues de base validées
+for f in ['aerienne-nano-1', 'rue-nano-1', 'cour-nano-1', 'parking-nano-1']: _cp(os.path.join(PL, 'pers', f + '.png'), os.path.join(OUT, f + '.png'))   # perspectives Nano Banana retenues par Mathias (22/10), depuis les vues de base validées
 for f in ['08-v1-iso', '09-best-ensemble', '10-best-rue']: clean_views.clean(os.path.join(PL, 'img', f + '.png'), os.path.join(OUT, f + '.png'))   # retire les pastilles « arbre abattu » de l'éditeur
 for p in ['plan-masse', 'plan-masse-v1', 'appartement-T1s', 'appartement-T2', 'appartement-T1bis']:
-    if os.path.exists(os.path.join(D.PIECES, p + '.svg')): shutil.copy(os.path.join(D.PIECES, p + '.svg'), os.path.join(OUT, 'pieces', p + '.svg'))
+    if os.path.exists(os.path.join(D.PIECES, p + '.svg')): _cp(os.path.join(D.PIECES, p + '.svg'), os.path.join(OUT, 'pieces', p + '.svg'))
 old = open(os.path.join(OLD, 'rapport.html'), encoding='utf-8').read()
 TERR = re.findall(r'<svg.*?</svg>', [s for s in old.split('<section') if 'Coupe paysagère' in s][0], re.S)[0]   # coupe territoriale (repris de la version précédente du rapport)
 
@@ -182,9 +188,9 @@ P.append(page('A.3', 'Analyse du site — reportage photographique (1/2)', PHS['
 P.append(page('A.4', 'Analyse du site — reportage photographique (2/2) et lecture du site', PHS['body2'], 'phpage'))
 
 # ── A.5 scénario retenu (plan à gauche, principe, chiffres clés, petites vues)
-P.append(page('A.5', 'Scénario retenu — deux lames et parking en haut de parcelle', '''
+P.append(page('A.5', 'Scénario retenu — deux lames, parking en haut de parcelle et rangée sur le chemin', '''
 <div class="g2 w60"><div class="fig white"><img src="pieces/plan-masse.svg"><div class="cap">Scénario retenu — plan masse coté (BVE)</div></div>
-<div class="txt"><h3>Principe</h3><p>Deux lames R+%d à coursives, orientées nord-nord-est / sud-sud-ouest, tenues à distance du lot SIDR, autour d'une <b>cour plantée</b> réservée aux résidents. Le <b>stationnement</b> est regroupé en haut de parcelle, à 1,5 m des limites, desservi depuis le chemin à l'est ; les deux lames se prolongent au-dessus de ce parking (A' et B', sur poteaux) jusqu'à leurs escaliers et ascenseurs, reliés par une passerelle.</p>
+<div class="txt"><h3>Principe</h3><p>Deux lames R+%d à coursives, orientées nord-nord-est / sud-sud-ouest, tenues à distance du lot SIDR, autour d'une <b>cour plantée</b> réservée aux résidents. Le <b>stationnement</b> est en haut de parcelle, à 1,5 m des limites, desservi depuis le chemin à l'est, complété par une rangée de places le long du chemin au sud ; les deux lames se prolongent au-dessus de ce parking (A' et B', sur poteaux) jusqu'à leurs escaliers et ascenseurs, reliés par une passerelle.</p>
 <ul><li><b>Bât. A</b> (est) : micro-crèche au RDC (entrée à l'est, jardin de %s m²), services FJT et salle collective au sud ; logements aux étages.</li>
 <li><b>Bât. B</b> (ouest) : bureaux FJT au nord et <b>pôle administratif MLE</b> au sud (accueil du public sur le chemin) ; logements aux étages.</li>
 <li>Entrées séparées : résidence à l'est près de l'accès véhicules, crèche à l'est, public MLE au sud-ouest ; partie clôturée MLE + services FJT au RDC.</li>
@@ -225,7 +231,7 @@ def vue(src, cap, cls='', pos='center'):
 P.append(page('A.9', 'Vues', '''
 <div class="persp">%s%s%s</div>
 <p class=note>Vues de la maquette 3D BVE (IGN BD TOPO, RGE ALTI, LiDAR HD, orthophoto IGN), volumétries indicatives. Images d'ambiance générées (Leonardo, Nano Banana) à partir des vues de base de la maquette détaillée, contrôlées avant génération (baies, varangues, coursives, toitures 4 pans, RDC réel, clôtures) : matériaux et ambiance indicatifs.</p>''' % (
-    vue('aerienne-nano-1.png', 'Vue aérienne depuis le sud-ouest — les deux lames, le stationnement en haut de parcelle, la cour plantée', 'big'),
+    vue('aerienne-nano-1.png', 'Vue aérienne depuis le sud-ouest — les deux lames, le stationnement, la cour plantée', 'big'),
     vue('rue-nano-1.png', 'Depuis le chemin Mille Roches — clôture sur voie, entrée piétonne'),
     vue('cour-nano-1.png', 'La cour entre les lames — coursives, passerelles, clôture ajourée de la cour')), 'vues'))
 
@@ -268,7 +274,7 @@ synt2 = ('<table class=grid>'
   '<tr><td>Surface de plancher</td><td class=n>%s m²</td><td>%s</td></tr>'
   '<tr><td>Ratio SHAB / SDP</td><td class=n>%s</td><td>coursives extérieures hors SDP</td></tr>'
   '<tr><td>Emprise bâtie</td><td class=n>%s m²</td><td>%d %% de l\'assiette (CES maximal %s)</td></tr>'
-  '<tr><td>Stationnement</td><td class=n>%d pl.</td><td>besoin %d (%s) · haut de parcelle %d · allée %d · chemin %d</td></tr>'
+  '<tr><td>Stationnement</td><td class=n>%d pl.</td><td>besoin %d (%s) · haut de parcelle %d · allée %d · rangée sud %d</td></tr>'
   '<tr><td>Arbres</td><td class=n>%d / %d</td><td>abattus / replantés</td></tr>%s</table>') % (
   N, nT1, nT1b, nT2, f1(shab), f1(shab / N), f1(su), sep(creche_su), sep(mle_su), f1(sdp), ('cible %s m² (%+d %%)' % (sep(sdp_cible), round(100 * (sdp / sdp_cible - 1)))) if sdp_cible else '', f2(shab / sdp),
   sep(empr), round(100 * empr / lot), R['site']['zonage'].get('ces', '—'), NPL, need['total'], par_use, p_haut, p_allee, p_poche + p_autre, felled, planted, fence_metre())
@@ -289,6 +295,15 @@ if 'ACCES_LIAISON_PIETONNE_ESTIMEE' in ACV: vig.append('<li><b>Liaison piétonne
 if AC.get('conflits'): vig.append('<li><b>Conflit piétons / véhicules</b> : %s m sur l’allée du parking.</li>' % f1(AC['conflits'][0]['longueur']))
 _sas = [s for f_ in ('BtAsurparking', 'BtBsurparking') for s in (D._S.jload('logements-v1-%s.bimshow-house.json' % f_).get('sas') or [])] if os.path.exists(os.path.join(D.PL, 'logements-v1-BtAsurparking.bimshow-house.json')) else []
 if _sas: vig.append('<li><b>Sas obligatoire</b> entre le parking couvert et les circulations (%d sas de %s m² mini, Bât. A’ et B’), avec paroi coupe-feu hall / parking.</li>' % (len(_sas), f1(min(s['surface'] for s in _sas)).replace(',0', '')))
+_ty = LG.get('types', {}); _t2m = (_ty.get('T2') or {}).get('shabMoy'); _tbm = (_ty.get('T1bis') or {}).get('shabMoy')
+vig.append('<li><b>T2 de %s m²</b> (programme Konseyali, note du 06/10) : le cahier SEMAC 2023 vise 50 m² (T2B LLTS), avec une cuisine de 2,12 m de large et une chambre de 12 m² ; ici cuisine 1,67 m et chambre 11,7 m². Écart assumé, à arbitrer avec la SEMAC.</li>' % (f1(_t2m) if _t2m else '46'))
+_pl_ratio = NPL / N if N else 0
+SEMAC_BOX = ('<div class=warn style="margin-top:3mm"><h3 style="margin-top:0">Cahier des prescriptions SEMAC 2023 — écarts restants</h3><ul>'
+    '<li><b>T1 bis</b> : %s m² pour 30 (%s %%).</li><li><b>T2</b> : %s m² pour 50.</li>'
+    '<li><b>Stationnement</b> : %s place par logement pour 1 (ratio FJT à faire trancher).</li>'
+    '<li><b>Cuisine des T2</b> à 1,67 m (2,12 m visés) ; <b>chambre des T2</b> à 11,7 m² (12 m² visés).</li></ul>'
+    '<p class=note>17 points non évaluables à l\'esquisse (garde-corps, ventilation des salles de bains, revêtements…). Audit des planches BVE contre le cahier SEMAC 2023.</p></div>') % (
+    f1(_tbm) if _tbm else '—', ('%+d' % round(100 * (_tbm / 30 - 1))) if _tbm else '—', f1(_t2m) if _t2m else '—', ('%.2f' % _pl_ratio).replace('.', ','))
 if alertes: vig.append('<li><b>Alertes de la sonde BVE</b> : %s.</li>' % ' ; '.join(alertes))
 if studio_ecarts: vig.append('<li><b>Plans de cellules</b> (TODO) : %s.</li>' % ' ; '.join(studio_ecarts))
 if (R.get('circulationsOperation') or {}).get('rampes'): vig.append('<li><b>Rampes à 5 %%</b> (entrée est : %s m, 1 palier ; crèche : %s m) : à confirmer avec le terrassement.</li>' % tuple(f1(r['longueur']) for r in ([next(x for x in R['circulationsOperation']['rampes'] if 'logements' in x['allee']), next((x for x in R['circulationsOperation']['rampes'] if 'cr' in x['allee'] and 'pieton-cr' in x['allee']), R['circulationsOperation']['rampes'][-1])])))
@@ -303,8 +318,8 @@ P.append(page('A.10', 'Tableau de surfaces et points de vigilance', '''
 <h3 class=mt>Synthèse</h3>%s<div class=mt>%s</div>
 <p class=note>SHAB : surface habitable ; SU annexes : communs FJT, micro-crèche, pôle MLE ; SDP : pré-dimensionnement ±10 %% (coursives hors SDP). Source : sonde BVE « opération collective », projet %s.</p></div>
 <div class="txt"><h3>Points de vigilance</h3><ol>%s</ol>
-<h3>Suite proposée</h3><ul><li>Réunion Ville / SEMAC / SIDR sur l'évolution du PLU.</li><li>Plans types T1, T1 bis et T2 calés sur le programme.</li><li>Estimation des travaux et montage (LLTS, FSE, bonus EPFR).</li><li>Perspectives d'ambiance contrôlées pour la présentation aux élus.</li></ul></div></div>''' % (
-    rows, synt2, synth, D.PJ.get('cartouche', {}).get('dossier', ''), ''.join(vig)), 'surf'))
+<h3>Suite proposée</h3><ul><li>Réunion Ville / SEMAC / SIDR sur l'évolution du PLU.</li><li>Plans types T1, T1 bis et T2 calés sur le programme.</li><li>Estimation des travaux et montage (LLTS, FSE, bonus EPFR).</li><li>Perspectives d'ambiance contrôlées pour la présentation aux élus.</li></ul>%s</div></div>''' % (
+    rows, synt2, synth, D.PJ.get('cartouche', {}).get('dossier', ''), ''.join(vig), SEMAC_BOX), 'surf'))
 
 # ── Variante R+2 (appel client du 22/10) : A.11 plan masse coloré, A.12 tableau de surfaces et comparaison avec le scénario retenu ──
 # Même chaîne que le scénario retenu : D.Scen(planche) → plan_couleur_ind1.build(…, S) ; les chiffres viennent des result.json / pcmi.json des deux planches.
@@ -403,16 +418,70 @@ def cropped2(src, name, margin=55):
     t = re.sub(r'viewBox="[^"]*" width="[^"]*" height="[^"]*"', 'viewBox="%.1f %.1f %.1f %.1f"' % (x0, y0, x1 - x0, y1 - y0), t, 1)
     open(os.path.join(OUT, 'pieces', name), 'w', encoding='utf-8').write(t)
 cropped2(srcs2[0], 'plan-RDC-r2.svg', 125); cropped2(srcs2[1], 'plan-R1-r2.svg')
-for f_, n_ in (('aerienne-nano-1', 'r2-aerienne-nano-1.png'), ('base-rue', 'r2-base-rue.png'), ('base-parking', 'r2-base-parking.png')): shutil.copy(os.path.join(PL_R2, 'pers', f_ + '.png'), os.path.join(OUT, n_))
+for f_, n_ in (('aerienne-nano-1', 'r2-aerienne-nano-1.png'), ('rue-nano-1', 'r2-rue-nano-1.png'), ('cour-nano-1', 'r2-cour-nano-1.png'), ('parking-nano-2', 'r2-parking-nano-2.png')): _cp(os.path.join(PL_R2, 'pers', f_ + '.png'), os.path.join(OUT, n_))
 nlv2 = f_var['nlev'] - 1; rdc2 = [b['rdc'] for b in S2.BLOCKS]
 P.append(page('A.13', 'Variante R+%d — plans et images' % nlv2, f'''
 <div class="a11"><div class="a11p"><figure class="pl"><img src="pieces/plan-RDC-r2.svg"><figcaption>Variante R+{nlv2} — rez-de-chaussée (± 0,00 : {f2(min(rdc2))} à {f2(max(rdc2))} m NGR)</figcaption></figure>
 <figure class="pl"><img src="pieces/plan-R1-r2.svg"><figcaption>Variante R+{nlv2} — étage courant, R+1 (+ 3,00)</figcaption></figure></div>
 <div class="a11i"><figure class="big"><div class="vimg"><img src="r2-aerienne-nano-1.png"></div><figcaption>Vue aérienne de la variante R+{nlv2}, avec le jardin (image d'ambiance générée à partir de la maquette 3D)</figcaption></figure>
-<div class="g2"><figure><img src="r2-base-rue.png"><figcaption>Maquette 3D BVE — depuis la rue</figcaption></figure><figure><img src="r2-base-parking.png"><figcaption>Maquette 3D BVE — le parking</figcaption></figure></div></div></div>
-<p class=note>Plans de la planche BVE de la variante R+{nlv2} (recadrés, échelle ≈ 1/250) ; vues de la maquette 3D détaillée (IGN BD TOPO, RGE ALTI, orthophoto IGN), volumétries indicatives.</p>''', 'plans'))
+<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm"><figure><img src="r2-rue-nano-1.png"><figcaption>Depuis le chemin Mille Roches</figcaption></figure><figure><img src="r2-cour-nano-1.png"><figcaption>La cour entre les lames, coursives et passerelles</figcaption></figure><figure><img src="r2-parking-nano-2.png"><figcaption>Le stationnement sous les lames sur poteaux</figcaption></figure></div></div></div>
+<p class=note>Plans de la planche BVE de la variante R+{nlv2} (recadrés, échelle ≈ 1/250) ; images d'ambiance générées à partir des vues de la maquette 3D détaillée (IGN BD TOPO, RGE ALTI, orthophoto IGN), volumétries indicatives.</p>''', 'plans'))
 
-# ── A.14 Circulations : cartes de chaleur (plan de masse, R+1) lues dans la planche (pieces/circulations-{chaleur,pmr}-*.svg, result.json → circulationsOperation) ──
+# ── A.14 à A.16 Variante R+2 avec bloc C : la variante R+2 complétée par un bloc C (R+2 sur pilotis, 10 T1, sans cage propre) pour retrouver 60 logements (planche standre-bh513-fjt-r2-blocc) ──
+PL_R2C = os.environ.get('FJT_PLANCHE_R2C', 'C:/GITHUB/code-runner/docs/bve-pro/planches/standre-bh513-fjt-r2-blocc')
+S3 = D.Scen(PL_R2C); f_c = facts(S3); T3_, F3_ = S3.T, S3.F; nlv3 = f_c['nlev'] - 1
+print('plan masse coloré variante R+2 avec bloc C…'); pc3 = PC.build(os.path.join(OUT, 'plan_couleur_r2c.svg'), 'plan_ortho_r2c.jpg', S3)
+P.append(plan_page('A.14', 'Variante R+%d avec bloc C — plan masse coloré 1/500' % nlv3, os.path.join(OUT, 'plan_couleur_r2c.svg'), pc3, 'planche', 'variante R+%d complétée par le bloc C (R+%d sur pilotis, à l\'est de A\')' % (nlv3, nlv3)))
+
+c_t1, c_t1b, c_t2 = (T3_['logements'].get(k, 0) for k in ('T1', 'T1bis', 'T2'))
+rows3 = surf_rows(F3_, T3_['nLogts'], c_t1, c_t1b, c_t2, T3_['shab'], T3_['suAnnexes'], T3_['sdp'])
+pmr3 = (S3.V.get('pmr') or {}); pmrR = (D.V.get('pmr') or {}); pmrV = (S2.V.get('pmr') or {})
+def _c3(lab, vals, unit='', bold=False):
+    u = (' ' + unit) if unit else ''
+    return '<tr><td>%s</td>%s</tr>' % (lab, ''.join('<td class=n>%s%s</td>' % (v if isinstance(v, str) else sep(v), u) for v in vals))
+cmp3 = '<table class=cmp><tr><th>Critère</th><th>Scénario retenu R+%d</th><th>Variante R+%d</th><th>Variante R+%d avec bloc C</th></tr>%s</table>' % (f_ret['nlev'] - 1, f_var['nlev'] - 1, nlv3, ''.join([
+    _c3('Logements', [f_ret['N'], f_var['N'], f_c['N']]), _c3('dont T1', [f_ret['t1'], f_var['t1'], f_c['t1']]), _c3('dont T1 bis', [f_ret['t1b'], f_var['t1b'], f_c['t1b']]), _c3('dont T2', [f_ret['t2'], f_var['t2'], f_c['t2']]),
+    _c3('Surface habitable (SHAB)', [f_ret['shab'], f_var['shab'], f_c['shab']], 'm²'), _c3('Surface de plancher (SDP)', [f_ret['sdp'], f_var['sdp'], f_c['sdp']], 'm²'), _c3('Emprise bâtie', [f_ret['emprise'], f_var['emprise'], f_c['emprise']], 'm²'),
+    cmp_sec('Stationnement').replace('colspan=4', 'colspan=4'), _c3('Places', [f_ret['places'], f_var['places'], f_c['places']]), _c3('Besoin estimé', [f_ret['need'], f_var['need'], f_c['need']]),
+    _c3('Écart (places − besoin)', [('%+d' % v_).replace('-', '−') for v_ in (f_ret['places'] - f_ret['need'], f_var['places'] - f_var['need'], f_c['places'] - f_c['need'])]),
+    _c3('Places PMR (requises)', ['%d (%d)' % (m_.get('total', 0), m_.get('besoin', 0)) for m_ in (pmrR, pmrV, pmr3)])]))
+_etg = S3.piece_text('etage-type-blocC')   # textes de l'étage type de la planche (passerelles, calage, distance de secours)
+_dsec = [float(x) for x in re.findall(r'secours \(sonde\)[^\d]*([\d.]+) m', _etg)]
+d_sec = f1(max(_dsec)).replace(',0', '') if _dsec else '—'
+blocC = next(b for b in S3.BLOCKS if b['name'].startswith('Bât. C')); A_p = next(b for b in S3.BLOCKS if b['name'].startswith('Bât. A’'))
+_m_ = re.search(r'relevé de ([-−\d,\.]+) m', _etg); _relv = float(_m_.group(1).replace(',', '.').replace('−', '-')) if _m_ else None
+_pas = re.findall(r'passerelle ([\d,\.]+) m × ([\d,\.]+)', _etg); _pas_txt = ' et '.join('%s × %s m' % (a_, b_) for a_, b_ in _pas) or '1,6 m'
+_cal = ('<li><b>Calage de C relevé de %s m</b> (sol fini %s m NGR) pour les passerelles (%s) entre les paliers de A\' et la coursive de C.</li>' % (f2(_relv), f2(blocC['rdc']), _pas_txt)) if (_relv is not None and abs(_relv) >= 0.05) else ('<li><b>Calage de C identique à A\'</b> (sol fini %s m NGR) : passerelles de plain-pied (%s) entre les paliers de A\' et la coursive de C.</li>' % (f2(blocC['rdc']), _pas_txt))
+vigC = ('<div class=warn><h3 style="margin-top:0">Points de vigilance du bloc C</h3><ul>'
+        '%s'
+        '<li><b>Largeurs de passage</b> : 1,00 m entre palier et coursive de B\' (1,20 m demandé) et coursive de B\' à 1,35 m (1,50 m) : à reprendre en phase esquisse, à valider avec le bureau de contrôle.</li>'
+        '<li><b>T1 réduit de 17,6 m²</b> dans C (travée de 3,30 m, les autres T1 de C à 19,4 m²) : plan de cellule à confirmer.</li>'
+        '<li><b>Distance de secours</b> de %s m au plus jusqu\'à l\'escalier voisin (cage de A\'), dans les 25 m ; C n\'a pas de cage propre.</li>'
+        '<li><b>T1 bis ramenés à %d</b> (%d au programme du scénario retenu) pour tenir %d logements en R+%d : à valider avec la SEMAC.</li>'
+        '<li><b>Stationnement</b> : %d places pour un besoin de %d ; PMR %d / %d ; voie d\'accès sous C (hauteur libre 2,70 m).</li></ul></div>') % (
+        _cal, d_sec, f_c['t1b'], f_ret['t1b'], f_c['N'], nlv3, f_c['places'], f_c['need'], pmr3.get('total', 0), pmr3.get('besoin', 0))
+P.append(page('A.15', 'Variante R+%d avec bloc C — programme et comparaison' % nlv3, '''
+<div class="g2 w60"><div><h3>Variante R+%d avec bloc C : programme par bâtiment et par niveau</h3><table class=grid><tr><th>Bât.</th><th>Niveau</th><th>Destination</th><th>T1</th><th>T1 bis</th><th>T2</th><th>Logements</th><th>SHAB m²</th><th>Annexes SU m²</th><th>SDP m²</th></tr>%s</table>
+<p class=note>Le bloc C complète la variante R+%d : bâtiment de %s × %s m en R+%d sur pilotis, à l'est de A', 10 T1, sans cage propre (paliers de la cage A', passerelles). SHAB : surface habitable ; SU : communs FJT et locaux techniques ; SDP : pré-dimensionnement ±10 %% (coursives hors SDP).</p></div>
+<div><h3>Scénario retenu, variante R+%d et variante avec bloc C</h3>%s<div class=mt>%s</div></div></div>''' % (nlv3, rows3, nlv3, f1(blocC['len']), f1(blocC['depth']), nlv3, nlv3, cmp3, vigC), 'surf'))
+
+# A.16 : étage type R+1 du bloc C (passerelle), plan RDC (voie sous C, places sous C), perspective
+srcs3 = [os.path.join(S3.PIECES, 'dessin-v1-niveau-RDC.svg'), os.path.join(S3.PIECES, 'etage-type-blocC.svg')]
+crop_json3 = os.path.join(OUT, '_crop_r2c.json')
+subprocess.run([NODE, os.path.join(HERE, 'crop_bbox.cjs'), crop_json3] + srcs3, check=True, timeout=120)
+CR3 = json.load(open(crop_json3)); _c3b = CR3[srcs3[0]]; _m3 = 125
+_t3 = open(srcs3[0], encoding='utf-8').read()
+_t3 = re.sub(r'viewBox="[^"]*" width="[^"]*" height="[^"]*"', 'viewBox="%.1f %.1f %.1f %.1f"' % (_c3b['x0'] - _m3, _c3b['y0'] - _m3, _c3b['x1'] - _c3b['x0'] + 2 * _m3, _c3b['y1'] - _c3b['y0'] + 2 * _m3), _t3, 1)
+open(os.path.join(OUT, 'pieces', 'plan-RDC-r2c.svg'), 'w', encoding='utf-8').write(_t3)
+_e3 = CR3[srcs3[1]]; _te = open(srcs3[1], encoding='utf-8').read(); _me = 95
+_te = re.sub(r'viewBox="[^"]*" width="[^"]*" height="[^"]*"', 'viewBox="%.1f %.1f %.1f %.1f"' % (_e3['x0'] - _me, _e3['y0'] - _me, _e3['x1'] - _e3['x0'] + 2 * _me, _e3['y1'] - _e3['y0'] + 2 * _me), _te, 1)
+open(os.path.join(OUT, 'pieces', 'etage-type-blocC.svg'), 'w', encoding='utf-8').write(_te)
+_cp(os.path.join(PL_R2C, 'pers', 'angle-rue-nano-1.png'), os.path.join(OUT, 'r2c-angle-rue-nano-1.png'))
+P.append(page('A.16', 'Variante R+%d avec bloc C — étage type, rez-de-chaussée et perspective' % nlv3, f'''
+<div class="a16"><div class="a16p"><figure class="pl"><img src="pieces/etage-type-blocC.svg"><figcaption>Étage type R+1 : le bloc C relié aux paliers de A' par des passerelles ({_pas_txt}) ; SHAB des logements de C ; distance de secours {d_sec} m au plus</figcaption></figure></div><div class="a16i"><figure class="big"><div class="vimg"><img src="r2c-angle-rue-nano-1.png"></div><figcaption>Vue d'angle depuis la rue (image d'ambiance générée à partir de la maquette 3D)</figcaption></figure><div style="margin-top:4mm"><figure class="pl"><img src="pieces/plan-RDC-r2c.svg" style="height:112mm"><figcaption>Rez-de-chaussée (± 0,00 : {f2(blocC['rdc'])} m NGR au droit de C) : voie d'accès sous le bâtiment C (hauteur libre 2,70 m) et places sous C</figcaption></figure></div></div></div>
+<p class=note>Plans de la planche BVE de la variante R+{nlv3} avec bloc C (étage type et rez-de-chaussée recadré) ; image d'ambiance : volumétries et matériaux indicatifs.</p>''', 'plans'))
+
+# ── A.17 Circulations : cartes de chaleur (plan de masse, R+1) lues dans la planche (pieces/circulations-{chaleur,pmr}-*.svg, result.json → circulationsOperation) ──
 # 3 colonnes : scénario retenu (chemin le plus court), scénario retenu (parcours PMR, ascenseur seul), variante R+2 (chemin le plus court ; sans ascenseur, pas de carte PMR)
 import circ_crop as CC
 def circ_files(S, tag, kind='chaleur'):
@@ -493,14 +562,14 @@ txt12 = ('<p><b>Lecture.</b> L\'entrée PMR de référence est l\'entrée FJT, a
     (' (rampe de %s m)' % f1(next(r for (u, _, _, _), r in rampes_groupes(Cr) if u == 'crèche')['longueur'])) if any(u == 'crèche' for (u, _, _, _), _ in rampes_groupes(Cr)) else '',
     'requis' if asc_r.get('requis') else 'facultatif', max(b['niveauHaut'] for b in asc_r['blocs']), asc_r.get('present', 0),
     'requis' if asc_v.get('requis') else 'facultatif', max(b['niveauHaut'] for b in asc_v['blocs']), asc_v.get('present', 0))
-P.append(page('A.14', 'Circulations — cartes de chaleur', '''
+P.append(page('A.17', 'Circulations — cartes de chaleur', '''
 <div class="circ"><div class="cgrid3">%s%s%s%s%s%s</div>
 <div class="g3t mt">%s%s%s</div><div class="txt mt">%s</div></div>''' % (
     circ_fig(cf_ret.get('masse'), 'Plan de masse — scénario retenu R+3, chemin le plus court'), circ_fig(cf_pmr.get('masse'), 'Plan de masse — scénario retenu R+3, parcours PMR (ascenseur seul)'), circ_fig(cf_var.get('masse'), 'Plan de masse — variante R+2, chemin le plus court'),
     circ_fig(cf_ret.get('R1'), 'Étage R+1 — retenu, chemin le plus court'), circ_fig(cf_pmr.get('R1'), 'Étage R+1 — retenu, parcours PMR'), circ_fig(cf_var.get('R1'), 'Étage R+1 — variante R+2'),
     circ_table(D, 'Retenu R+3 — %d logements, chemin le plus court' % D.T['nLogts']), pmr_table(D, 'Retenu R+3 — parcours PMR') or '<div></div>', circ_table(S2, 'Variante R+2 — %d logements (sans ascenseur : pas de parcours PMR)' % S2.T['nLogts']), txt12), 'circp'))
 
-# ── A.15 Accès véhicules et piétons : cartes de chaleur des accès (pieces/acces-chaleur-*.svg) et résumé result.json → accesChaleur ──
+# ── A.18 Accès véhicules et piétons : cartes de chaleur des accès (pieces/acces-chaleur-*.svg) et résumé result.json → accesChaleur ──
 def acces_file(S, tag, n):
     src = os.path.join(S.PIECES, 'acces-chaleur-%s.svg' % n)
     if not os.path.exists(src): return None
@@ -531,7 +600,7 @@ txt13 = ('<p><b>Lecture.</b> Un seul portail, à l\'est, dessert tout le station
          'une liaison entre le stationnement et les halls est estimée (tireté) et reste à tracer au plan. Piétons et véhicules partagent %s m d\'allée de parking ; aucune allée ne traverse une voie.</p>') % (
     ares(Ar, 'desservies'), sep(cs_r['longueur']) if cs_r else '?', ares(Ar, 'directes'), ares(Av, 'places'),
     ares(Ar, 'pieton', 'allees'), ares(Ar, 'pieton', 'logements'), f1(ares(Ar, 'pieton', 'distMax') or 0), f1((Ar.get('conflits') or [{'longueur': 0}])[0]['longueur']))
-P.append(page('A.15', 'Accès véhicules et piétons — cartes de chaleur', '''
+P.append(page('A.18', 'Accès véhicules et piétons — cartes de chaleur', '''
 <div class="a13"><div class="cgrid2">%s%s%s%s</div><div class="a13r"><table class=cmp><tr><th style="text-align:left">Critère</th><th>Scénario retenu R+3</th><th>Variante R+2</th></tr>%s</table><div class="txt mt">%s</div>
 <p class=note>Plus court chemin du portail à chaque place, et de chaque place aux halls ; vitesse de marche 1,2 m/s ; tireté : tracé estimé. Seuils à valider par Mathias (23/10/2026). Source : sonde BVE, résumé accesChaleur.</p></div></div>''' % (
     acces_fig(af['veh'], 'Scénario retenu — accès véhicules (places desservies au-delà de chaque tronçon)'), acces_fig(af['pie'], 'Scénario retenu — accès piétons (logements desservis)'),
@@ -548,6 +617,7 @@ CSS = open(os.path.join(HERE, 'build_report_v2.py'), encoding='utf-8').read().sp
 .cmp{width:100%;border-collapse:collapse;font-size:9.5pt}.cmp th{background:#3e6f2c;color:#fff;padding:1.2mm 1.6mm;text-align:right}.cmp th:first-child{text-align:left}.cmp td{padding:1mm 1.6mm;border-bottom:1px solid #ddd}.cmp td.n{text-align:right;white-space:nowrap}.cmp tr.sec td{background:#eef6e8;font-weight:700}.cmp td.e{font-weight:700}
 .circp .body{left:8mm;right:8mm}.a13{display:grid;grid-template-columns:250mm 1fr;gap:6mm}.cgrid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm 4mm}.a13 .cf img{height:106mm}.a13r .cmp{font-size:9pt}.a13r .txt p{font-size:10pt;margin:0}.cgrid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm 4mm}.g3t{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm;align-items:start}.cf{margin:0;text-align:center}.cf img{height:75mm;width:100%;object-fit:contain;display:block}.cf figcaption{font-size:9pt;margin-top:.5mm}.circp .cmp{font-size:8.6pt}.circp .cmp td,.circp .cmp th{padding:.5mm 1.3mm;text-align:left}.circp .cmp tr.sec td{font-weight:700}.circp .txt p{font-size:10pt;margin:0}
 footer .ef{width:100mm}
+.a16{display:grid;grid-template-columns:1fr 170mm;gap:6mm;align-items:start}.a16p figure.pl img,.a16i figure.pl img{width:100%;height:auto;max-height:215mm;object-fit:contain;border:1px solid #ddd;background:#fff}.a16i figure.big img{border:1px solid #ddd}
 .a11{display:grid;grid-template-columns:215mm 1fr;gap:6mm;align-items:start}.a11p{display:grid;grid-template-columns:1fr;gap:4mm}.a11p figure.pl img{height:116mm;object-fit:contain;border:1px solid #ddd;background:#fff}.a11i figure.big .vimg{height:auto}.a11i figure.big img{border:1px solid #ddd}.a11i .g2{margin-top:4mm;gap:4mm}
 .a1{display:grid;grid-template-columns:200mm 1fr;gap:4mm 6mm;align-items:start}.a1imgs{display:grid;grid-template-columns:68mm 1fr;gap:4mm;align-items:start;margin-bottom:4mm}.a1L .plut{font-size:7.6pt}.a1R .prof{margin-top:2mm}.a1t{font-size:9pt}.a1t p,.a1t li{line-height:1.3;margin:0 0 1mm}.a1t h3{font-size:9.5pt;margin:1.5mm 0 1mm}
 .a1mid{grid-column:1/-1;display:grid;grid-template-columns:285mm 1fr;gap:5mm;align-items:center}.a1mid .sec svg{border:1px solid #e6e6e6}.cap2{font-size:7.5pt;color:#555}
