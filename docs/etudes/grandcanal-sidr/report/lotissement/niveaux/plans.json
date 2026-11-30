@@ -1,0 +1,700 @@
+{
+ "alertes": [],
+ "escaliers": [],
+ "shab": {
+  "0": 703.9000000000002,
+  "1": 921.7700000000001,
+  "2": 278.26
+ },
+ "poses": {
+  "0": [
+   {
+    "nom": "M1",
+    "typo": "T2",
+    "shab": 28.7,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M2",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M3",
+    "typo": "T4",
+    "shab": 44.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "chambre",
+     "sejour",
+     "wc",
+     "rangement",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M4",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M5",
+    "typo": "T2",
+    "shab": 28.7,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M6",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M7",
+    "typo": "T4",
+    "shab": 44.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "chambre",
+     "sejour",
+     "wc",
+     "rangement",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M8",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M9",
+    "typo": "T2",
+    "shab": 28.7,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M10",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M11",
+    "typo": "T4",
+    "shab": 44.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "chambre",
+     "sejour",
+     "wc",
+     "rangement",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M12",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M13",
+    "typo": "T2",
+    "shab": 28.7,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M14",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M15",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M16",
+    "typo": "T2",
+    "shab": 28.7,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M17",
+    "typo": "T3",
+    "shab": 36.6,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M18",
+    "typo": "T3",
+    "shab": 31,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "cellier",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M19",
+    "typo": "T4",
+    "shab": 35.3,
+    "pieces": [
+     "escalier",
+     "entree",
+     "wc",
+     "rangement",
+     "rangement",
+     "sejour",
+     "chambre",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "M20",
+    "typo": "T3",
+    "shab": 31,
+    "pieces": [
+     "escalier",
+     "entree",
+     "rangement",
+     "cellier",
+     "wc",
+     "sejour",
+     "varangue"
+    ]
+   }
+  ],
+  "1": [
+   {
+    "nom": "M1",
+    "typo": "T2",
+    "shab": 24.2,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "sdb",
+     "degagement",
+     "chambre",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M2",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M3",
+    "typo": "T4",
+    "shab": 37.9,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "rangement",
+     "rangement",
+     "sdb",
+     "wc",
+     "degagement",
+     "chambre",
+     "chambre",
+     "rangement",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M4",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M5",
+    "typo": "T2",
+    "shab": 24.2,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "sdb",
+     "degagement",
+     "chambre",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M6",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M7",
+    "typo": "T4",
+    "shab": 37.9,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "rangement",
+     "rangement",
+     "sdb",
+     "wc",
+     "degagement",
+     "chambre",
+     "chambre",
+     "rangement",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M8",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M9",
+    "typo": "T2",
+    "shab": 24.2,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "sdb",
+     "degagement",
+     "chambre",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M10",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M11",
+    "typo": "T4",
+    "shab": 37.9,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "rangement",
+     "rangement",
+     "sdb",
+     "wc",
+     "degagement",
+     "chambre",
+     "chambre",
+     "rangement",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M12",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M13",
+    "typo": "T2",
+    "shab": 24.2,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "sdb",
+     "degagement",
+     "chambre",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M14",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M15",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M16",
+    "typo": "T2",
+    "shab": 24.2,
+    "pieces": [
+     "escalier",
+     "rangement",
+     "sdb",
+     "degagement",
+     "chambre",
+     "rangement"
+    ]
+   },
+   {
+    "nom": "M17",
+    "typo": "T3",
+    "shab": 31.7,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "chambre",
+     "degagement",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M18",
+    "typo": "T3",
+    "shab": 39.4,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "cellier",
+     "degagement",
+     "chambre",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M19",
+    "typo": "T4",
+    "shab": 44.9,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "rangement",
+     "cellier",
+     "wc",
+     "degagement",
+     "chambre",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "M20",
+    "typo": "T3",
+    "shab": 39.4,
+    "pieces": [
+     "escalier",
+     "sdb",
+     "cellier",
+     "degagement",
+     "chambre",
+     "chambre"
+    ]
+   },
+   {
+    "nom": "nord 1 rue 1",
+    "typo": "T1",
+    "shab": 34.7,
+    "pieces": [
+     "entree",
+     "sdb",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 1 rue 2",
+    "typo": "T2",
+    "shab": 52,
+    "pieces": [
+     "sdb",
+     "entree",
+     "cuisine",
+     "chambre",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 1 cour",
+    "typo": "T2",
+    "shab": 52.5,
+    "pieces": [
+     "cuisine",
+     "entree",
+     "sdb",
+     "sejour",
+     "chambre",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 2 rue 1",
+    "typo": "T1",
+    "shab": 34.7,
+    "pieces": [
+     "entree",
+     "sdb",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 2 rue 2",
+    "typo": "T2",
+    "shab": 52,
+    "pieces": [
+     "sdb",
+     "entree",
+     "cuisine",
+     "chambre",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 2 cour",
+    "typo": "T2",
+    "shab": 52.5,
+    "pieces": [
+     "cuisine",
+     "entree",
+     "sdb",
+     "sejour",
+     "chambre",
+     "varangue"
+    ]
+   }
+  ],
+  "2": [
+   {
+    "nom": "nord 1 rue 1",
+    "typo": "T1",
+    "shab": 34.7,
+    "pieces": [
+     "entree",
+     "sdb",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 1 rue 2",
+    "typo": "T2",
+    "shab": 52,
+    "pieces": [
+     "sdb",
+     "entree",
+     "cuisine",
+     "chambre",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 1 cour",
+    "typo": "T2",
+    "shab": 52.5,
+    "pieces": [
+     "cuisine",
+     "entree",
+     "sdb",
+     "sejour",
+     "chambre",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 2 rue 1",
+    "typo": "T1",
+    "shab": 34.7,
+    "pieces": [
+     "entree",
+     "sdb",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 2 rue 2",
+    "typo": "T2",
+    "shab": 52,
+    "pieces": [
+     "sdb",
+     "entree",
+     "cuisine",
+     "chambre",
+     "sejour",
+     "varangue"
+    ]
+   },
+   {
+    "nom": "nord 2 cour",
+    "typo": "T2",
+    "shab": 52.5,
+    "pieces": [
+     "cuisine",
+     "entree",
+     "sdb",
+     "sejour",
+     "chambre",
+     "varangue"
+    ]
+   }
+  ]
+ }
+}

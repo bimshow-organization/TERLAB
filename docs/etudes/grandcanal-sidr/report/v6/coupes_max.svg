@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 470" width="100%" font-family="Arial, sans-serif">
+<defs><pattern id="hs" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#d08a1e" stroke-width="1.6"/></pattern></defs>
+<text x="20.0" y="18" font-size="14.5" font-weight="bold" fill="#222">Deux pans + lucarnes · pente 31,1°</text>
+<line x1="103.8" y1="169.0" x2="446.7" y2="169.0" stroke="#c0392b" stroke-dasharray="6 4" stroke-width="1"/>
+<text x="444.0" y="172.0" font-size="9.5" fill="#c0392b">égout max. 9,0 m (Ub1)</text>
+<line x1="103.8" y1="88.0" x2="446.7" y2="88.0" stroke="#c0392b" stroke-dasharray="6 4" stroke-width="1"/>
+<text x="444.0" y="91.0" font-size="9.5" fill="#c0392b">faîtage max. 12,0 m (Ub1)</text>
+<line x1="103.8" y1="412.0" x2="446.7" y2="412.0" stroke="#555" stroke-width="1.2"/>
+<text x="114.0" y="408.0" font-size="9.5" fill="#333" text-anchor="end" font-weight="normal">RDC · stationnement</text>
+<rect x="120.0" y="336.4" width="310.5" height="5.4" fill="#333"/>
+<text x="114.0" y="332.4" font-size="9.5" fill="#333" text-anchor="end" font-weight="normal">R+1 · +2,80</text>
+<rect x="120.0" y="260.8" width="310.5" height="5.4" fill="#333"/>
+<text x="114.0" y="256.8" font-size="9.5" fill="#333" text-anchor="end" font-weight="normal">R+2 · +5,60</text>
+<rect x="120.0" y="185.2" width="310.5" height="5.4" fill="#333"/>
+<text x="114.0" y="181.2" font-size="9.5" fill="#b5651d" text-anchor="end" font-weight="bold">Combles · +8,40</text>
+<rect x="159.2" y="185.2" width="5.4" height="221.4" fill="#777"/>
+<rect x="386.0" y="185.2" width="5.4" height="221.4" fill="#777"/>
+<line x1="120.0" y1="331.0" x2="120.0" y2="309.4" stroke="#999" stroke-width="1"/>
+<line x1="120.0" y1="255.4" x2="120.0" y2="233.8" stroke="#999" stroke-width="1"/>
+<line x1="120.0" y1="179.8" x2="120.0" y2="158.2" stroke="#999" stroke-width="1"/>
+<line x1="430.5" y1="331.0" x2="430.5" y2="309.4" stroke="#999" stroke-width="1"/>
+<line x1="430.5" y1="255.4" x2="430.5" y2="233.8" stroke="#999" stroke-width="1"/>
+<line x1="430.5" y1="179.8" x2="430.5" y2="158.2" stroke="#999" stroke-width="1"/>
+<rect x="228.4" y="136.6" width="135.3" height="48.6" fill="#f6e7a8"/>
+<rect x="161.8" y="136.6" width="66.6" height="48.6" fill="url(#hs)"/>
+<rect x="363.7" y="136.6" width="25.0" height="48.6" fill="url(#hs)"/>
+<polyline points="161.8,169.0 296.2,88.0 430.5,169.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<polygon points="168.6,172.8 296.2,95.9 423.8,172.8 423.8,178.5 168.6,178.5 168.6,172.8" fill="none" stroke="#aaa" stroke-width="0.7"/>
+<polygon points="161.8,185.2 161.8,184.9 430.5,184.9 430.5,185.2 161.8,185.2" fill="none" stroke="#aaa" stroke-width="0.7"/>
+<polyline points="161.8,169.0 161.8,113.7 253.6,113.7" fill="none" stroke="#e8921c" stroke-width="3" stroke-dasharray="7 4"/>
+<polyline points="388.7,169.0 388.7,113.7 338.7,113.7" fill="none" stroke="#e8921c" stroke-width="3"/>
+<text x="157.8" y="107.7" font-size="9" fill="#b5651d" text-anchor="middle">lucarne-porte (1 par logement)</text>
+<text x="394.7" y="107.7" font-size="9" fill="#b5651d" text-anchor="middle">lucarne (1/2 de la façade)</text>
+<line x1="120.0" y1="185.2" x2="120.0" y2="158.2" stroke="#999" stroke-width="1"/>
+<text x="140.9" y="142.0" font-size="8.5" fill="#555" text-anchor="middle">coursive</text><text x="140.9" y="151.5" font-size="8.5" fill="#555" text-anchor="middle">à l’air libre</text>
+<line x1="120.0" y1="72.0" x2="161.8" y2="72.0" stroke="#999"/><line x1="120.0" y1="69.0" x2="120.0" y2="75.0" stroke="#999"/>
+<text x="140.9" y="68.0" font-size="9" fill="#555" text-anchor="middle">coursive 1,55</text>
+<line x1="161.8" y1="72.0" x2="388.7" y2="72.0" stroke="#999"/><line x1="161.8" y1="69.0" x2="161.8" y2="75.0" stroke="#999"/>
+<text x="275.2" y="68.0" font-size="9" fill="#555" text-anchor="middle">logement 8,40</text>
+<line x1="388.7" y1="72.0" x2="430.5" y2="72.0" stroke="#999"/><line x1="388.7" y1="69.0" x2="388.7" y2="75.0" stroke="#999"/>
+<text x="409.6" y="68.0" font-size="9" fill="#555" text-anchor="middle">varangue 1,55</text>
+<text x="30.0" y="432.0" font-size="10.5" fill="#222">SHAB (≥ 1,80 m) : 6,29 m de profondeur moyenne sur 8,40, soit 75 %</text>
+<text x="30.0" y="445.0" font-size="10.5" fill="#222">≥ 2,20 m entre lucarnes : 3,67 m · sous lucarne : toute la profondeur</text>
+<text x="30.0" y="458.0" font-size="10.5" fill="#222">varangue sous les combles (≥ 2,20 m) : 0,00 m</text>
+<text x="610.0" y="18" font-size="14.5" font-weight="bold" fill="#222">Mansart · brisis 75° jusqu’à +11,06, terrasson 12°</text>
+<line x1="693.8" y1="169.0" x2="1036.7" y2="169.0" stroke="#c0392b" stroke-dasharray="6 4" stroke-width="1"/>
+<text x="1034.0" y="172.0" font-size="9.5" fill="#c0392b">égout max. 9,0 m (Ub1)</text>
+<line x1="693.8" y1="88.0" x2="1036.7" y2="88.0" stroke="#c0392b" stroke-dasharray="6 4" stroke-width="1"/>
+<text x="1034.0" y="91.0" font-size="9.5" fill="#c0392b">faîtage max. 12,0 m (Ub1)</text>
+<line x1="693.8" y1="412.0" x2="1036.7" y2="412.0" stroke="#555" stroke-width="1.2"/>
+<text x="704.0" y="408.0" font-size="9.5" fill="#333" text-anchor="end" font-weight="normal">RDC · stationnement</text>
+<rect x="710.0" y="336.4" width="310.5" height="5.4" fill="#333"/>
+<text x="704.0" y="332.4" font-size="9.5" fill="#333" text-anchor="end" font-weight="normal">R+1 · +2,80</text>
+<rect x="710.0" y="260.8" width="310.5" height="5.4" fill="#333"/>
+<text x="704.0" y="256.8" font-size="9.5" fill="#333" text-anchor="end" font-weight="normal">R+2 · +5,60</text>
+<rect x="710.0" y="185.2" width="310.5" height="5.4" fill="#333"/>
+<text x="704.0" y="181.2" font-size="9.5" fill="#b5651d" text-anchor="end" font-weight="bold">Combles · +8,40</text>
+<rect x="749.1" y="185.2" width="5.4" height="221.4" fill="#777"/>
+<rect x="976.0" y="185.2" width="5.4" height="221.4" fill="#777"/>
+<line x1="710.0" y1="331.0" x2="710.0" y2="309.4" stroke="#999" stroke-width="1"/>
+<line x1="710.0" y1="255.4" x2="710.0" y2="233.8" stroke="#999" stroke-width="1"/>
+<line x1="710.0" y1="179.8" x2="710.0" y2="158.2" stroke="#999" stroke-width="1"/>
+<line x1="1020.5" y1="331.0" x2="1020.5" y2="309.4" stroke="#999" stroke-width="1"/>
+<line x1="1020.5" y1="255.4" x2="1020.5" y2="233.8" stroke="#999" stroke-width="1"/>
+<line x1="1020.5" y1="179.8" x2="1020.5" y2="158.2" stroke="#999" stroke-width="1"/>
+<rect x="767.4" y="136.6" width="211.4" height="48.6" fill="#f6e7a8"/>
+<polyline points="751.9,169.0 766.8,113.4 886.2,88.0 1005.6,113.4 1020.5,169.0" fill="none" stroke="#222" stroke-width="2.4"/>
+<polygon points="758.6,169.9 772.2,119.1 886.2,94.9 1000.1,119.1 1013.8,169.9 1013.8,178.5 758.6,178.5 758.6,169.9" fill="none" stroke="#aaa" stroke-width="0.7"/>
+<polygon points="751.9,185.2 751.9,184.9 1020.5,184.9 1020.5,185.2 751.9,185.2" fill="none" stroke="#aaa" stroke-width="0.7"/>
+<line x1="710.0" y1="185.2" x2="710.0" y2="158.2" stroke="#999" stroke-width="1"/>
+<text x="730.9" y="142.0" font-size="8.5" fill="#555" text-anchor="middle">coursive</text><text x="730.9" y="151.5" font-size="8.5" fill="#555" text-anchor="middle">à l’air libre</text>
+<line x1="710.0" y1="72.0" x2="751.9" y2="72.0" stroke="#999"/><line x1="710.0" y1="69.0" x2="710.0" y2="75.0" stroke="#999"/>
+<text x="730.9" y="68.0" font-size="9" fill="#555" text-anchor="middle">coursive 1,55</text>
+<line x1="751.9" y1="72.0" x2="978.7" y2="72.0" stroke="#999"/><line x1="751.9" y1="69.0" x2="751.9" y2="75.0" stroke="#999"/>
+<text x="865.2" y="68.0" font-size="9" fill="#555" text-anchor="middle">logement 8,40</text>
+<line x1="978.7" y1="72.0" x2="1020.5" y2="72.0" stroke="#999"/><line x1="978.7" y1="69.0" x2="978.7" y2="75.0" stroke="#999"/>
+<text x="999.6" y="68.0" font-size="9" fill="#555" text-anchor="middle">varangue 1,55</text>
+<text x="620.0" y="432.0" font-size="10.5" fill="#222">SHAB (≥ 1,80 m) : 7,83 m de profondeur moyenne sur 8,40, soit 93 %</text>
+<text x="620.0" y="445.0" font-size="10.5" fill="#222">≥ 2,20 m : 7,71 m</text>
+<text x="620.0" y="458.0" font-size="10.5" fill="#222">varangue sous les combles (≥ 2,20 m) : 0,86 m</text>
+</svg>

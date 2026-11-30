@@ -1,0 +1,8 @@
+[
+ {"id":"T1-ext","bat":1,"code":"105-T1","type":"T1","role":"extrémité est"},
+ {"id":"T2-cou","bat":2,"code":"103-T2","type":"T2","role":"courant"},
+ {"id":"T2-ext","bat":3,"code":"101-T2","type":"T2","role":"extrémité (B3)"},
+ {"id":"T3-cou","bat":1,"code":"103-T3","type":"T3","role":"courant"},
+ {"id":"T3-ext","bat":1,"code":"101-T3","type":"T3","role":"extrémité ouest"},
+ {"id":"T4-cou","bat":2,"code":"101-T4","type":"T4","role":"extrémité ouest"}
+]

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1171" height="891" viewBox="0 0 1171 891" font-family="Segoe UI, Arial, sans-serif">
+<defs><pattern id="hR1" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="#d64545" stroke-width="1.4"/></pattern><pattern id="hLib" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><line x1="0" y1="0" x2="0" y2="7" stroke="#3a9a4a" stroke-width="1.2"/></pattern><marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e07b00"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="16" y="26" font-size="17" font-weight="bold">Croquis 2 · R+2 à 36 logements : B2 épaissi + lame accolée à B3</text><text x="16" y="46" font-size="12" fill="#555">Pistes de Mathias (04/11) : B2 à 13,0 m avec plus de T4, immeuble en face de B3 sur la poche P8 · croquis du 04/11/2026</text>
+<g transform="translate(0,56)">
+<polygon points="98.0,332.6 221.2,247.7 262.4,221.3 433.7,98.0 512.4,253.0 596.5,413.5 693.3,592.8 464.7,713.3 409.7,636.2 306.8,723.9 276.2,664.9 180.0,484.1 98.0,332.6" fill="#f3f6ee" stroke="#b03030" stroke-width="2"/>
+<path d="M699.8,605.2 L706.6,596.9 L705.6,586.2 L608.9,406.9 L524.8,246.6 L446.5,92.4 L446.1,91.6 L438.3,84.8 L438.2,84.8 L438.2,84.8 L427.9,85.3 L427.8,85.3 L427.8,85.3 L565.0,360.9 L246.6,607.5 L232.9,613.3 L256.4,657.4 L582.9,396.8 L687.8,611.5 L699.8,605.2 Z" fill-rule="evenodd" fill="url(#hR1)" stroke="#d64545" stroke-width="0.8" opacity="0.9"/>
+<polygon points="125.4,339.2 232.8,265.1 274.6,238.3 426.0,129.4 493.8,262.8 578.1,423.5 664.7,584.1 471.1,686.2 426.8,624.0 413.5,605.4 396.1,620.2 313.3,690.8 294.8,655.0 198.4,474.1 125.4,339.2" fill="none" stroke="#666" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M212.4,340.7 L228.2,371.9 L433.5,267.6 L502.1,232.8 L486.2,201.6 L417.7,236.4 L212.4,340.7 Z" fill-rule="evenodd" fill="#d9dadc" stroke="none"/>
+<path d="M565.1,353.5 L565.0,353.3 L461.4,405.8 L461.3,405.8 L423.9,424.8 L269.1,503.4 L285.0,534.7 L439.8,456.0 L477.2,437.0 L581.0,384.4 L581.2,384.3 L572.9,368.4 L560.9,356.5 L565.1,353.5 Z" fill-rule="evenodd" fill="#d9dadc" stroke="none"/>
+<path d="M585.7,429.5 L584.0,429.0 L582.3,428.8 L580.6,428.7 L578.9,428.7 L577.2,429.0 L575.6,429.4 L573.9,429.9 L572.4,430.6 L570.9,431.5 L569.5,432.5 L536.7,458.7 L558.5,486.0 L584.1,465.7 L615.2,475.4 L615.4,475.5 L617.2,475.9 L619.1,476.2 L621.0,476.3 L621.0,476.3 L621.0,458.9 L609.1,436.8 L585.7,429.5 Z" fill-rule="evenodd" fill="#d9dadc" stroke="none"/>
+<polygon points="151.5,321.4 397.4,196.5 433.5,267.6 187.6,392.5 151.5,321.4" fill="#dde3ee" stroke="#6b7b99" stroke-width="0.8" fill-opacity="0.85"/>
+<text x="292.5" y="301.5" font-size="10" text-anchor="middle" font-weight="normal" fill="#3d4b66">P 10</text>
+<polygon points="208.3,484.0 403.6,384.9 439.7,456.0 244.4,555.2 208.3,484.0" fill="#dde3ee" stroke="#6b7b99" stroke-width="0.8" fill-opacity="0.85"/>
+<text x="324.0" y="477.1" font-size="10" text-anchor="middle" font-weight="normal" fill="#3d4b66">P 7</text>
+<polygon points="427.3,523.6 558.6,418.8 602.3,473.5 471.0,578.3 427.3,523.6" fill="#dde3ee" stroke="#6b7b99" stroke-width="0.8" fill-opacity="0.85"/>
+<text x="514.8" y="505.6" font-size="10" text-anchor="middle" font-weight="normal" fill="#3d4b66">P 8</text>
+<polygon points="211.3,369.5 429.1,258.9 445.0,290.1 227.2,400.7 211.3,369.5" fill="#dde3ee" stroke="#6b7b99" stroke-width="0.8" fill-opacity="0.85"/>
+<text x="328.2" y="336.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#3d4b66">P 10</text>
+<polygon points="92.2,440.9 209.4,671.9 575.8,485.9 458.6,254.9 92.2,440.9" fill="none" stroke="#8a8a8a" stroke-width="0.8" stroke-dasharray="2 3"/>
+<polygon points="151.5,321.4 179.9,306.9 216.1,378.0 187.6,392.5" fill="#f6d365" stroke="#555" stroke-width="0.6"/>
+<text x="183.8" y="358.1" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 183.8 358.1)">T1</text>
+<polygon points="179.9,306.9 235.2,278.8 271.4,350.0 216.1,378.0" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/>
+<text x="225.7" y="336.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 225.7 336.8)">T3</text>
+<polygon points="235.2,278.8 290.5,250.8 326.7,321.9 271.4,350.0" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/>
+<text x="280.9" y="308.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 280.9 308.8)">T3</text>
+<polygon points="290.5,250.8 345.8,222.7 382.0,293.8 326.7,321.9" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/>
+<text x="336.2" y="280.7" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 336.2 280.7)">T3</text>
+<polygon points="345.8,222.7 401.1,194.6 437.3,265.7 382.0,293.8" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/>
+<text x="391.5" y="252.6" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 391.5 252.6)">T3</text>
+<polygon points="151.5,321.4 401.1,194.6 437.3,265.7 187.6,392.5" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="269.3" y="244.2" font-size="11" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 269.3 244.2)"><tspan font-weight="bold">B1</tspan> · R+1, R+2 · 40,0 m (+0,6)</text>
+<polygon points="205.1,477.8 257.0,451.5 298.2,532.6 246.3,559.0" fill="#c3a3e0" stroke="#555" stroke-width="0.6"/>
+<text x="251.6" y="513.6" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 251.6 513.6)">T4</text>
+<polygon points="257.0,451.5 291.6,433.9 332.8,515.1 298.2,532.6" fill="#9fd8a4" stroke="#555" stroke-width="0.6"/>
+<text x="294.9" y="491.7" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 294.9 491.7)">T2</text>
+<polygon points="291.6,433.9 335.2,411.8 376.4,492.9 332.8,515.1" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/>
+<text x="334.0" y="471.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 334.0 471.8)">T3</text>
+<polygon points="335.2,411.8 369.8,394.2 411.0,475.4 376.4,492.9" fill="#9fd8a4" stroke="#555" stroke-width="0.6"/>
+<text x="373.1" y="452.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 373.1 452.0)">T2</text>
+<polygon points="369.8,394.2 421.7,367.8 462.9,449.0 411.0,475.4" fill="#c3a3e0" stroke="#555" stroke-width="0.6"/>
+<text x="416.3" y="430.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 416.3 430.0)">T4</text>
+<polygon points="205.1,477.8 421.7,367.8 462.9,449.0 246.3,559.0" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="306.4" y="409.1" font-size="11" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 306.4 409.1)"><tspan font-weight="bold">B2</tspan> · R+1, R+2 · 34,7 m · prof. 13,0 m</text>
+<polygon points="429.1,610.3 471.8,588.6 509.1,662.2 466.5,683.9" fill="#9fd8a4" stroke="#555" stroke-width="0.6"/>
+<text x="469.1" y="644.6" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 469.1 644.6)">T2</text>
+<polygon points="471.8,588.6 525.5,561.3 562.9,634.9 509.1,662.2" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/>
+<text x="517.3" y="620.2" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 517.3 620.2)">T3</text>
+<polygon points="525.5,561.3 554.8,546.4 592.2,620.1 562.9,634.9" fill="#bbbbbb" stroke="#555" stroke-width="0.6"/>
+<polygon points="554.8,546.4 597.4,524.8 634.8,598.4 592.2,620.1" fill="#9fd8a4" stroke="#555" stroke-width="0.6"/>
+<text x="594.8" y="580.8" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 594.8 580.8)">T2</text>
+<polygon points="597.4,524.8 625.1,510.7 662.5,584.4 634.8,598.4" fill="#f6d365" stroke="#555" stroke-width="0.6"/>
+<text x="630.0" y="563.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 630.0 563.0)">T1</text>
+<polygon points="429.1,610.3 625.1,510.7 662.5,584.4 466.5,683.9" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="575.9" y="656.6" font-size="11" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 575.9 656.6)"><tspan font-weight="bold">B3</tspan> · rez + R+1, R+2 · 31,4 m (+3,4)</text>
+<polygon points="409.0,570.6 456.9,546.3 477.1,585.9 429.1,610.3" fill="#f6d365" stroke="#555" stroke-width="0.6" fill-opacity="0.75"/>
+<text x="443.0" y="586.7" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 443.0 586.7)">T1</text>
+<polygon points="456.9,546.3 531.0,508.7 551.1,548.3 477.1,585.9" fill="#9fd8a4" stroke="#555" stroke-width="0.6" fill-opacity="0.75"/>
+<text x="504.0" y="555.7" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 504.0 555.7)">T2</text>
+<polygon points="531.0,508.7 605.0,471.1 625.1,510.7 551.1,548.3" fill="#9fd8a4" stroke="#555" stroke-width="0.6" fill-opacity="0.75"/>
+<text x="578.0" y="518.1" font-size="10" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 578.0 518.1)">T2</text>
+<polygon points="409.0,570.6 605.0,471.1 625.1,510.7 429.1,610.3" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="519.7" y="487.7" font-size="11" text-anchor="middle" font-weight="normal" fill="#222" transform="rotate(-26.9 519.7 487.7)"><tspan font-weight="bold">B3’</tspan> · R+1, R+2 sur P8 · 31,4 × 6,4 m, accolé à B3</text>
+<line x1="187.6" y1="392.5" x2="225.6" y2="467.4" stroke="#e07b00" stroke-width="1.3" marker-end="url(#fl)"/>
+<text x="217.1" y="429.9" font-size="11" text-anchor="start" font-weight="bold" fill="#c06000">12,0 m</text>
+<line x1="462.9" y1="449.0" x2="500.9" y2="523.9" stroke="#e07b00" stroke-width="1.3" marker-end="url(#fl)"/>
+<text x="492.4" y="486.5" font-size="11" text-anchor="start" font-weight="bold" fill="#c06000">12,0 m</text>
+<g transform="translate(761,34)"><circle r="14" fill="#fff" stroke="#333"/><path d="M0,-11 L5,6 L0,2 L-5,6 z" fill="#333"/><text y="-17" font-size="11" text-anchor="middle" font-weight="bold">N</text></g>
+<g transform="translate(20,799)"><rect width="70.0" height="5" fill="#333"/><rect x="70.0" width="70.0" height="5" fill="#fff" stroke="#333"/><text y="18" font-size="10">0</text><text x="70.0" y="18" font-size="10" text-anchor="middle">10</text><text x="140.0" y="18" font-size="10" text-anchor="middle">20 m</text></g>
+</g>
+<g transform="translate(801,80)">
+<text x="0" y="0" font-size="12.5" font-weight="bold" fill="#333">Pistes du 04/11 · B2 à 13 m + B3’ sur P8</text>
+<text x="0" y="17" font-size="11.5" fill="#333">B1 (40 m), mixité rdc11 : 5 + 5</text><text x="330" y="17" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">10 lgts</text>
+<text x="0" y="34" font-size="11.5" fill="#333">B2 34,7 × 13,0 m : 5 + 5</text><text x="330" y="34" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">10 lgts (4 T4)</text>
+<text x="0" y="51" font-size="11.5" fill="#333">B3 (31,4 m) R+2 : 2 + 4 + 4</text><text x="330" y="51" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">10 lgts</text>
+<text x="0" y="68" font-size="11.5" fill="#333">B3’ accolé, 6,4 m de prof. : 3 + 3</text><text x="330" y="68" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">6 lgts</text>
+<text x="0" y="85" font-size="11.5" fill="#333">Total</text><text x="330" y="85" font-size="11.5" text-anchor="end" font-weight="bold" fill="#222">36 logements</text>
+<text x="0" y="102" font-size="11.5" fill="#333">Mixité</text><text x="330" y="102" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">7 T1 · 13 T2 · 12 T3 · 4 T4</text>
+<text x="0" y="119" font-size="11.5" fill="#333">Mixité en % (cible 5/40/40/15)</text><text x="330" y="119" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">19 / 36 / 33 / 11</text>
+<text x="0" y="136" font-size="11.5" fill="#333"></text><text x="330" y="136" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222"></text>
+<text x="0" y="153" font-size="12.5" font-weight="bold" fill="#333">Stationnement</text>
+<text x="0" y="170" font-size="11.5" fill="#333">Posées : 35 + 1 (B2) ; P8 sous B3’</text><text x="330" y="170" font-size="11.5" text-anchor="end" font-weight="bold" fill="#222">36</text>
+<text x="0" y="187" font-size="11.5" fill="#333">Requises SIDR (2 dès le T3)</text><text x="330" y="187" font-size="11.5" text-anchor="end" font-weight="bold" fill="#b03030">52 → manque 16</text>
+<text x="0" y="204" font-size="11.5" fill="#333">Requises PLU (1 par logement aidé)</text><text x="330" y="204" font-size="11.5" text-anchor="end" font-weight="bold" fill="#1d7a33">36 → OK</text>
+<text x="0" y="221" font-size="11.5" fill="#333">Prolonger P8 à l’ouest (croquis 1)</text><text x="330" y="221" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222">+3 possibles</text>
+<text x="0" y="238" font-size="11.5" fill="#333"></text><text x="330" y="238" font-size="11.5" text-anchor="end" font-weight="normal" fill="#222"></text>
+<text x="0" y="255" font-size="12.5" font-weight="bold" fill="#333">Perméabilité</text>
+<text x="0" y="272" font-size="11.5" fill="#333">Pleine terre (hors places ajoutées)</text><text x="330" y="272" font-size="11.5" text-anchor="end" font-weight="bold" fill="#1d7a33">2331 m² (56 %)</text>
+<rect x="0" y="318" width="16" height="11" fill="#f6d365" stroke="#555" stroke-width="0.6"/><text x="22" y="328" font-size="11">T1 (35 m²)</text>
+<rect x="0" y="334" width="16" height="11" fill="#9fd8a4" stroke="#555" stroke-width="0.6"/><text x="22" y="344" font-size="11">T2 (54 m²)</text>
+<rect x="0" y="350" width="16" height="11" fill="#8fb8e8" stroke="#555" stroke-width="0.6"/><text x="22" y="360" font-size="11">T3 (68 m²)</text>
+<rect x="0" y="366" width="16" height="11" fill="#c3a3e0" stroke="#555" stroke-width="0.6"/><text x="22" y="376" font-size="11">T4 (81 m²)</text>
+<rect x="0" y="382" width="16" height="11" fill="#bbbbbb" stroke="#555" stroke-width="0.6"/><text x="22" y="392" font-size="11">noyau de B3</text>
+<text x="0" y="418" font-size="11" fill="#555"><tspan x="0">B2 : +1,0 m côté cour (cour B1–B2 ramenée à 12 m),</tspan><tspan x="0" dy="15">+0,6 m côté sud ; 15 m impossible (R1 et cour &lt; 12 m).</tspan><tspan x="0" dy="15">Plus profond = trames plus étroites : 2 T4 par niveau.</tspan><tspan x="0" dy="15">B3’ : à 1,4 m de B3, il ne tient les 12 m de B2 qu’accolé</tspan><tspan x="0" dy="15">à B3 (même bâtiment) : coursive de B3 partagée,</tspan><tspan x="0" dy="15">logements mono-orientés nord, sur pilotis au-dessus de P8.</tspan><tspan x="0" dy="22" font-weight="bold" fill="#b03030">À trancher : coursive de B3 entre deux façades</tspan><tspan x="0" dy="15" fill="#b03030">(lumière, vis-à-vis, sécurité incendie), lecture</tspan><tspan x="0" dy="15" fill="#b03030">« contigu » de l’art. 2.1.4, places au ratio SIDR.</tspan></text>
+</g></svg>

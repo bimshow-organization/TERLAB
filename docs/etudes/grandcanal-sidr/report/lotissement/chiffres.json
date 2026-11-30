@@ -1,0 +1,52 @@
+{
+ "logements": 32,
+ "typologies": {
+  "T1": 4,
+  "T2": 13,
+  "T3": 11,
+  "T4": 4
+ },
+ "parts": {
+  "T1": 12,
+  "T2": 41,
+  "T3": 34,
+  "T4": 12
+ },
+ "places": 48,
+ "places_requises": 47,
+ "places_detail": {
+  "nord": 30,
+  "sud": 11,
+  "voie_basse": 4,
+  "pmr": 3
+ },
+ "maisons": 20,
+ "maisons_rue": 5,
+ "maisons_sud_ouest": 3,
+ "plots": [
+  [
+   "nord 1",
+   "N1 T1+T2 | T2 · N2 T1+T2 | T2"
+  ],
+  [
+   "nord 2",
+   "N1 T1+T2 | T2 · N2 T1+T2 | T2"
+  ]
+ ],
+ "parc_couvert_nord_m2": 307,
+ "porte_place_max": 26.9,
+ "au_dela_30m": [],
+ "pleine_terre_pct": 35.2,
+ "stationnement": "plu",
+ "parcours_pietons": {
+  "max_m": 65.4,
+  "hors_chemin": [],
+  "sur_voie": [],
+  "inaccessibles": []
+ },
+ "combles": true,
+ "serie": "T2,T3,T4,T3",
+ "rue_serie": "T2,T3,T3,T2,T3",
+ "shab": 1914,
+ "ecart_cible": 0.162
+}

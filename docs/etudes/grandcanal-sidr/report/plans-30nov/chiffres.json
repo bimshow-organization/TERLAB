@@ -1,0 +1,48 @@
+[
+ {
+  "id": "A",
+  "logements": 32,
+  "typologies": {
+   "T1": 6,
+   "T2": 13,
+   "T3": 8,
+   "T4": 5
+  },
+  "places_requises": 45,
+  "places_posees": 35,
+  "places_candidates": 10,
+  "places_perdues_noyaux": 0,
+  "pmr": 4,
+  "pleine_terre_pct": 58.3,
+  "distances": {
+   "B1_B2": 13.0,
+   "B2_B3": 19.0
+  },
+  "hors_enveloppe_m2": 0.3,
+  "en_R1_m2": 0.5,
+  "ascenseurs": 3
+ },
+ {
+  "id": "B",
+  "logements": 32,
+  "typologies": {
+   "T1": 6,
+   "T2": 13,
+   "T3": 8,
+   "T4": 5
+  },
+  "places_requises": 45,
+  "places_posees": 47,
+  "places_candidates": 0,
+  "places_perdues_noyaux": 0,
+  "pmr": 5,
+  "pleine_terre_pct": 53.6,
+  "distances": {
+   "B1_B2": 10.0,
+   "B2_B3": 22.0
+  },
+  "hors_enveloppe_m2": 0.3,
+  "en_R1_m2": 0.0,
+  "ascenseurs": 2
+ }
+]
