@@ -52,7 +52,7 @@ def build(out_svg):
         E.append('<path d="%s" fill="%s" fill-opacity="0.5" fill-rule="evenodd" stroke="%s" stroke-width="0.35"/>' % (path(gv), fill, stroke))
     for s in sidr: E.append('<polygon points="%s" fill="#fff" fill-opacity="0.12" stroke="#fff" stroke-width="0.5" stroke-dasharray="2 1.2"/>' % P(list(s.exterior.coords)))
     E.append('<polygon points="%s" fill="#ff8a1f" fill-opacity="0.10" stroke="#ff8a1f" stroke-width="0.9"/>' % P(D.LOT))
-    for bl in D.BLOCKS: E.append('<polygon points="%s" fill="#fff" fill-opacity="0.55" stroke="#222" stroke-width="0.3"/>' % P(bl['fp']))
+    # lames du projet masquées (rapport diffusé au client : cartes PPRN et topographie sans implantation)
     halo = 'paint-order:stroke;stroke:#000;stroke-opacity:.75;stroke-width:0.7px;stroke-linejoin:round'
     c = lot.centroid; E.append('<text x="%.1f" y="%.1f" font-size="3.4" font-weight="700" fill="#ffb15c" text-anchor="middle" style="%s">Assiette FJT · %s m²</text>' % (c.x, lot.bounds[3] + 5, halo, '{:,.0f}'.format(lot.area).replace(',', ' ')))
     s0 = sidr[0].centroid; E.append('<text x="%.1f" y="%.1f" font-size="3" fill="#fff" text-anchor="middle" style="%s">lot SIDR</text>' % (s0.x, s0.y, halo))

@@ -1,0 +1,209 @@
+{
+ "etroite/T1s": {
+  "cellule": "etroite",
+  "typo": "T1s",
+  "largeurAxes": 3.3,
+  "profondeurAxes": 5.7,
+  "net": [
+   3.12,
+   5.5
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 3.9
+   },
+   {
+    "id": "piece",
+    "aire": 12.98
+   }
+  ],
+  "shab": 16.63,
+  "terrasse": 4.68,
+  "piece": 12.98
+ },
+ "etroite/T1": {
+  "cellule": "etroite",
+  "typo": "T1",
+  "largeurAxes": 5.1,
+  "profondeurAxes": 5.7,
+  "net": [
+   4.92,
+   5.5
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 5.04
+   },
+   {
+    "id": "piece",
+    "aire": 21.7
+   }
+  ],
+  "shab": 26.49,
+  "terrasse": 7.38,
+  "piece": 21.7
+ },
+ "etroite/T1bis": {
+  "cellule": "etroite",
+  "typo": "T1bis",
+  "largeurAxes": 6,
+  "profondeurAxes": 5.7,
+  "net": [
+   5.82,
+   5.5
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 5.04
+   },
+   {
+    "id": "piece",
+    "aire": 26.65
+   }
+  ],
+  "shab": 31.44,
+  "terrasse": 8.73,
+  "piece": 26.65
+ },
+ "etroiteH2/T1s": {
+  "cellule": "etroiteH2",
+  "typo": "T1s",
+  "largeurAxes": 3.9,
+  "profondeurAxes": 4.99,
+  "net": [
+   3.72,
+   4.79
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 4.8
+   },
+   {
+    "id": "piece",
+    "aire": 12.71
+   }
+  ],
+  "shab": 17.26,
+  "terrasse": 5.58,
+  "piece": 12.71
+ },
+ "etroiteH2/T1": {
+  "cellule": "etroiteH2",
+  "typo": "T1",
+  "largeurAxes": 5.7,
+  "profondeurAxes": 4.99,
+  "net": [
+   5.52,
+   4.79
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 5.04
+   },
+   {
+    "id": "piece",
+    "aire": 21.08
+   }
+  ],
+  "shab": 25.87,
+  "terrasse": 8.28,
+  "piece": 21.08
+ },
+ "etroiteH2/T1bis": {
+  "cellule": "etroiteH2",
+  "typo": "T1bis",
+  "largeurAxes": 6.6,
+  "profondeurAxes": 4.99,
+  "net": [
+   6.42,
+   4.79
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 5.04
+   },
+   {
+    "id": "piece",
+    "aire": 25.39
+   }
+  ],
+  "shab": 30.18,
+  "terrasse": 9.63,
+  "piece": 25.39
+ },
+ "kairos/T1s": {
+  "cellule": "kairos",
+  "typo": "T1s",
+  "largeurAxes": 4.2,
+  "profondeurAxes": 4.5,
+  "net": [
+   4.02,
+   4.3
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 4.4
+   },
+   {
+    "id": "piece",
+    "aire": 12.59
+   }
+  ],
+  "shab": 16.74,
+  "terrasse": 6.03,
+  "piece": 12.59
+ },
+ "kairos/T1": {
+  "cellule": "kairos",
+  "typo": "T1",
+  "largeurAxes": 6.3,
+  "profondeurAxes": 4.5,
+  "net": [
+   6.12,
+   4.3
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 4.62
+   },
+   {
+    "id": "piece",
+    "aire": 21.39
+   }
+  ],
+  "shab": 25.76,
+  "terrasse": 9.18,
+  "piece": 21.39
+ },
+ "kairos/T1bis": {
+  "cellule": "kairos",
+  "typo": "T1bis",
+  "largeurAxes": 7.5,
+  "profondeurAxes": 4.5,
+  "net": [
+   7.32,
+   4.3
+  ],
+  "pieces": [
+   {
+    "id": "sdb",
+    "aire": 4.62
+   },
+   {
+    "id": "piece",
+    "aire": 26.55
+   }
+  ],
+  "shab": 30.92,
+  "terrasse": 10.98,
+  "piece": 26.55
+ }
+}

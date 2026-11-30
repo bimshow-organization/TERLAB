@@ -1,0 +1,125 @@
+{
+ "cellule": "mixte",
+ "titre": "mixte : T1 hybrides H2, T1 25 et T1 bis en cellule étroite",
+ "largeurs": {
+  "T1s": 4.2,
+  "T1bis": 5.1,
+  "T2": 5.7
+ },
+ "profondeurCellule": 7.13,
+ "terrasse": 0,
+ "blocs": [
+  {
+   "nom": "Bât. A",
+   "lenAvant": 32.4,
+   "lenApres": 33,
+   "depthAvant": 10.51,
+   "depthApres": 8.93,
+   "deplacement": -0.3,
+   "logements": 20,
+   "axes": 609.62,
+   "terrasses": 0,
+   "parType": {
+    "T1s 4.2×7.13": 19,
+    "T1bis 5.7×7.13": 1
+   }
+  },
+  {
+   "nom": "Bât. B",
+   "lenAvant": 29.7,
+   "lenApres": 30.9,
+   "depthAvant": 10.5,
+   "depthApres": 8.93,
+   "deplacement": 0.6,
+   "logements": 23,
+   "axes": 740.09,
+   "terrasses": 0,
+   "parType": {
+    "T1s 4.2×7.13": 22,
+    "T1bis 5.7×7.13": 2
+   }
+  },
+  {
+   "nom": "Bât. A’ (sur parking)",
+   "lenAvant": 15.3,
+   "lenApres": 12.9,
+   "depthAvant": 10.51,
+   "depthApres": 8.63,
+   "deplacement": -1.2,
+   "logements": 5,
+   "axes": 156.15,
+   "terrasses": 0,
+   "parType": {
+    "T1s 4.2×7.13": 4,
+    "T1 5.1×7.13": 1
+   }
+  },
+  {
+   "nom": "Bât. B’ (sur parking)",
+   "lenAvant": 22.5,
+   "lenApres": 23.1,
+   "depthAvant": 10.5,
+   "depthApres": 8.63,
+   "deplacement": -0.3,
+   "logements": 12,
+   "axes": 397.85,
+   "terrasses": 0,
+   "parType": {
+    "T1 5.1×7.13": 6,
+    "T1s 4.2×7.13": 6
+   }
+  }
+ ],
+ "alertes": [
+  {
+   "bloc": "Bât. B",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 1/3 : [-9.96,6.69] → [-8.9,8.3]"
+  },
+  {
+   "bloc": "Bât. B",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 2/3 : [-0.15,10.27] → [-0.54,11.35]"
+  },
+  {
+   "bloc": "Bât. A",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 2/3 : [5.74,12.4] → [4.94,14.61]"
+  },
+  {
+   "bloc": "Bât. A",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 3/3 : [15.55,15.98] → [13.3,17.66]"
+  }
+ ],
+ "rdc": [
+  {
+   "bloc": "Bât. A",
+   "annexes": 145.5,
+   "longueurAnnexes": 22.45,
+   "noyau": 3.37,
+   "libre": 6.78,
+   "logements": 1
+  },
+  {
+   "bloc": "Bât. B",
+   "annexes": 92,
+   "longueurAnnexes": 14.19,
+   "noyau": 0,
+   "libre": 13.14,
+   "logements": 2
+  }
+ ],
+ "colonnes": [
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "x": [
+    4.5,
+    8.7
+   ],
+   "largeur": 4.2,
+   "logements": 3
+  }
+ ],
+ "total": 60
+}

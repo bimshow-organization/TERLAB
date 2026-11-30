@@ -9,7 +9,7 @@ source du savoir-faire, à consulter / réimplémenter, pas à maintenir.
 |---|---|---|
 | `atlas-capacite-constructible.html` | Atlas de la Capacité Constructible · Méthodes & Outils | enveloppe / gabarit / capacité (le plus ciblé) |
 | `terlab-plan-editor-v7.html` | TERLAB — Éditeur Plan Masse v7 | emprise / plan masse |
-| `atlas-typologies-logement.html` | Atlas des Typologies · Individuel → Collectif | typologies bâties |
+| `atlas-typologies-logement.html` | Atlas des Typologies · Individuel → Collectif | typologies bâties — **archive du 06/10/2026** : chiffres et chaîne périmés ; version vivante générée par `houseg-speech/tools/atlas-typologies.mjs` → `houseg-speech/doc/atlas-typologies/index.html` (24/10/2026) |
 | `terlab_svg_audit_resume.html` | TERLAB · Audit Géométrie SVG · Résumé | audit géométrie d'enveloppe |
 
 ## moteur/

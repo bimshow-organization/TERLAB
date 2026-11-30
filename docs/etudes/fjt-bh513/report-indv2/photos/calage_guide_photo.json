@@ -1,0 +1,580 @@
+{
+ "description": "Calage du guide photo de Pierre (carte GUIDE PHOTO.pdf rendue à 150 dpi, 2481x1754 px) sur l’orthophoto IGN du rapport (repère maquette x=E-E0, z=-(N-N0), RGR92 UTM 40S, E0=359656, N0=7680461). Le guide est la même orthophoto IGN, délavée : points homologues = angles de bâtiments appariés par corrélation (patch gabarit) puis contrôlés à l’oeil.",
+ "points": [
+  {
+   "id": "P1",
+   "guide_px": [
+    1318.0,
+    738.0
+   ],
+   "ortho_px": [
+    1369.0,
+    961.0
+   ],
+   "local_m": [
+    8.9,
+    -40.9
+   ],
+   "correlation": 0.999
+  },
+  {
+   "id": "P2",
+   "guide_px": [
+    468.0,
+    1572.0
+   ],
+   "ortho_px": [
+    178.0,
+    2144.0
+   ],
+   "local_m": [
+    -110.2,
+    77.4
+   ],
+   "correlation": 0.998
+  },
+  {
+   "id": "P3",
+   "guide_px": [
+    1944.0,
+    1571.0
+   ],
+   "ortho_px": [
+    2265.0,
+    2125.0
+   ],
+   "local_m": [
+    98.5,
+    75.5
+   ],
+   "correlation": 0.996
+  },
+  {
+   "id": "P4",
+   "guide_px": [
+    490.0,
+    163.0
+   ],
+   "ortho_px": [
+    192.0,
+    161.0
+   ],
+   "local_m": [
+    -108.8,
+    -120.9
+   ],
+   "correlation": 0.998
+  },
+  {
+   "id": "P5",
+   "guide_px": [
+    1924.0,
+    158.0
+   ],
+   "ortho_px": [
+    2220.0,
+    137.0
+   ],
+   "local_m": [
+    94.0,
+    -123.3
+   ],
+   "correlation": 0.994
+  },
+  {
+   "id": "P6",
+   "guide_px": [
+    1179.0,
+    1556.0
+   ],
+   "ortho_px": [
+    1182.0,
+    2113.0
+   ],
+   "local_m": [
+    -9.8,
+    74.3
+   ],
+   "correlation": 0.993
+  },
+  {
+   "id": "P7",
+   "guide_px": [
+    481.0,
+    856.0
+   ],
+   "ortho_px": [
+    188.0,
+    1137.0
+   ],
+   "local_m": [
+    -109.2,
+    -23.3
+   ],
+   "correlation": 0.997
+  },
+  {
+   "id": "P9",
+   "guide_px": [
+    1328.0,
+    151.0
+   ],
+   "ortho_px": [
+    1376.0,
+    134.0
+   ],
+   "local_m": [
+    9.6,
+    -123.6
+   ],
+   "correlation": 0.994
+  }
+ ],
+ "affine": {
+  "matrice_guide_px_vers_local_m": [
+   [
+    0.14138881634764217,
+    0.001197220316800196,
+    -178.28273329122783
+   ],
+   [
+    -0.0012019690676219998,
+    0.14071639875579622,
+    -143.22125700717982
+   ]
+  ],
+  "residu_rms_m": 0.06061744183570396,
+  "residu_max_m": 0.07925818746726616,
+  "leave_one_out_m": [
+   0.08894360839902192,
+   0.07017408135052215,
+   0.09820675039812325,
+   0.05059330731458081,
+   0.12258105891136084,
+   0.1124962210164546,
+   0.09581206047019912,
+   0.09872323015547511
+  ]
+ },
+ "ortho_large": {
+  "fichier": "plan_ortho_photos.jpg",
+  "cx": -8,
+  "cz": -22,
+  "mpp": 0.1,
+  "W": 2400,
+  "H": 2300
+ },
+ "marqueurs_guide": {
+  "1": {
+   "guide_px": [
+    875,
+    292
+   ],
+   "local_m": [
+    -54.22,
+    -103.18
+   ],
+   "cap_guide_deg": 197,
+   "cap_exif_deg": 195.2,
+   "ecart_cap_deg": 2,
+   "gps_m": [
+    -50.99,
+    -109.78
+   ],
+   "ecart_gps_m": 7.3,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "2": {
+   "guide_px": [
+    984,
+    331
+   ],
+   "local_m": [
+    -38.76,
+    -97.83
+   ],
+   "cap_guide_deg": 243,
+   "cap_exif_deg": 263.5,
+   "ecart_cap_deg": -20,
+   "gps_m": [
+    -40.5,
+    -98.49
+   ],
+   "ecart_gps_m": 1.9,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "3": {
+   "guide_px": [
+    711,
+    262
+   ],
+   "local_m": [
+    -77.44,
+    -107.21
+   ],
+   "cap_guide_deg": 126,
+   "cap_exif_deg": 118.6,
+   "ecart_cap_deg": 7,
+   "gps_m": [
+    -80.71,
+    -106.76
+   ],
+   "ecart_gps_m": 3.3,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "4": {
+   "guide_px": [
+    822,
+    487
+   ],
+   "local_m": [
+    -61.48,
+    -75.68
+   ],
+   "cap_guide_deg": 14,
+   "cap_exif_deg": 23.7,
+   "ecart_cap_deg": -10,
+   "gps_m": [
+    -62.23,
+    -72.47
+   ],
+   "ecart_gps_m": 3.3,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "5": {
+   "guide_px": [
+    1784,
+    824
+   ],
+   "local_m": [
+    74.94,
+    -29.42
+   ],
+   "cap_guide_deg": 221,
+   "cap_exif_deg": 229.4,
+   "ecart_cap_deg": -8,
+   "gps_m": [
+    71.9,
+    -24.71
+   ],
+   "ecart_gps_m": 5.6,
+   "erreur_gps_annoncee_m": 10.6
+  },
+  "6": {
+   "guide_px": [
+    1566,
+    1122
+   ],
+   "local_m": [
+    44.48,
+    12.78
+   ],
+   "cap_guide_deg": 21,
+   "cap_exif_deg": 354.7,
+   "ecart_cap_deg": 26,
+   "gps_m": [
+    40.52,
+    21.37
+   ],
+   "ecart_gps_m": 9.5,
+   "erreur_gps_annoncee_m": 2.7
+  },
+  "7": {
+   "guide_px": [
+    1541,
+    1136
+   ],
+   "local_m": [
+    40.96,
+    14.78
+   ],
+   "cap_guide_deg": 240,
+   "cap_exif_deg": 273.0,
+   "ecart_cap_deg": -33,
+   "gps_m": [
+    36.17,
+    19.57
+   ],
+   "ecart_gps_m": 6.8,
+   "erreur_gps_annoncee_m": 2.9
+  },
+  "8": {
+   "guide_px": [
+    1401,
+    1234
+   ],
+   "local_m": [
+    21.28,
+    28.74
+   ],
+   "cap_guide_deg": 196,
+   "cap_exif_deg": 196.0,
+   "ecart_cap_deg": 0,
+   "gps_m": [
+    21.24,
+    29.84
+   ],
+   "ecart_gps_m": 1.1,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "9": {
+   "guide_px": [
+    1455,
+    1347
+   ],
+   "local_m": [
+    29.05,
+    44.57
+   ],
+   "cap_guide_deg": 291,
+   "cap_exif_deg": 272.7,
+   "ecart_cap_deg": 18,
+   "gps_m": [
+    24.83,
+    43.95
+   ],
+   "ecart_gps_m": 4.3,
+   "erreur_gps_annoncee_m": 5.1
+  },
+  "10": {
+   "guide_px": [
+    1321,
+    1381
+   ],
+   "local_m": [
+    10.15,
+    49.52
+   ],
+   "cap_guide_deg": 38,
+   "cap_exif_deg": 35.8,
+   "ecart_cap_deg": 2,
+   "gps_m": [
+    14.17,
+    47.43
+   ],
+   "ecart_gps_m": 4.5,
+   "erreur_gps_annoncee_m": 5.0
+  },
+  "11": {
+   "guide_px": [
+    1201,
+    1395
+   ],
+   "local_m": [
+    -6.8,
+    51.63
+   ],
+   "cap_guide_deg": 204,
+   "cap_exif_deg": 211.3,
+   "ecart_cap_deg": -7,
+   "gps_m": [
+    -41.38,
+    36.82
+   ],
+   "ecart_gps_m": 37.6,
+   "erreur_gps_annoncee_m": 40.2
+  },
+  "12": {
+   "guide_px": [
+    1218,
+    1358
+   ],
+   "local_m": [
+    -4.45,
+    46.41
+   ],
+   "cap_guide_deg": 17,
+   "cap_exif_deg": 29.4,
+   "ecart_cap_deg": -12,
+   "gps_m": [
+    -5.17,
+    48.82
+   ],
+   "ecart_gps_m": 2.5,
+   "erreur_gps_annoncee_m": 3.5
+  },
+  "13": {
+   "guide_px": [
+    1118,
+    1298
+   ],
+   "local_m": [
+    -18.66,
+    38.08
+   ],
+   "cap_guide_deg": 74,
+   "cap_exif_deg": 50.7,
+   "ecart_cap_deg": 23,
+   "gps_m": [
+    -20.86,
+    38.19
+   ],
+   "ecart_gps_m": 2.2,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "14": {
+   "guide_px": [
+    1065,
+    1305
+   ],
+   "local_m": [
+    -26.14,
+    39.13
+   ],
+   "cap_guide_deg": 328,
+   "cap_exif_deg": 328.0,
+   "ecart_cap_deg": 0,
+   "gps_m": [
+    -19.41,
+    38.79
+   ],
+   "ecart_gps_m": 6.7,
+   "erreur_gps_annoncee_m": 4.7
+  },
+  "15": {
+   "guide_px": [
+    831,
+    1233
+   ],
+   "local_m": [
+    -59.31,
+    29.28
+   ],
+   "cap_guide_deg": 62,
+   "cap_exif_deg": 84.7,
+   "ecart_cap_deg": -23,
+   "gps_m": [
+    -55.31,
+    28.95
+   ],
+   "ecart_gps_m": 4.0,
+   "erreur_gps_annoncee_m": 5.1
+  },
+  "16": {
+   "guide_px": [
+    832,
+    1055
+   ],
+   "local_m": [
+    -59.38,
+    4.23
+   ],
+   "cap_guide_deg": 127,
+   "cap_exif_deg": 160.7,
+   "ecart_cap_deg": -34,
+   "gps_m": [
+    -56.36,
+    6.51
+   ],
+   "ecart_gps_m": 3.8,
+   "erreur_gps_annoncee_m": 3.5
+  },
+  "17": {
+   "guide_px": [
+    772,
+    791
+   ],
+   "local_m": [
+    -68.18,
+    -32.84
+   ],
+   "cap_guide_deg": 109,
+   "cap_exif_deg": 169.2,
+   "ecart_cap_deg": -60,
+   "gps_m": [
+    -60.48,
+    -2.68
+   ],
+   "ecart_gps_m": 31.1,
+   "erreur_gps_annoncee_m": 3.4
+  },
+  "ESC1": {
+   "guide_px": [
+    1383,
+    1512
+   ],
+   "local_m": [
+    19.07,
+    67.88
+   ],
+   "cap_guide_deg": 38,
+   "cap_exif_deg": 21.8,
+   "ecart_cap_deg": 16,
+   "gps_m": [
+    21.81,
+    63.05
+   ],
+   "ecart_gps_m": 5.6,
+   "erreur_gps_annoncee_m": 14.0
+  },
+  "ESC2": {
+   "guide_px": [
+    1378,
+    1451
+   ],
+   "local_m": [
+    18.29,
+    59.3
+   ],
+   "cap_guide_deg": 102,
+   "cap_exif_deg": 83.3,
+   "ecart_cap_deg": 19,
+   "gps_m": [
+    17.48,
+    63.39
+   ],
+   "ecart_gps_m": 4.2,
+   "erreur_gps_annoncee_m": 3.3
+  },
+  "PANO": {
+   "guide_px": [
+    1012,
+    1054
+   ],
+   "local_m": [
+    -33.94,
+    3.88
+   ],
+   "cap_guide_deg": null,
+   "cap_exif_deg": 78.0,
+   "ecart_cap_deg": null,
+   "gps_m": [
+    -17.32,
+    12.33
+   ],
+   "ecart_gps_m": 18.6,
+   "erreur_gps_annoncee_m": 4.7
+  }
+ },
+ "autres_elements_guide_px": {
+  "armoire_electrique": [
+   1425,
+   1193
+  ],
+  "escalier_polyligne": [
+   [
+    1413,
+    1471
+   ],
+   [
+    1473,
+    1482
+   ],
+   [
+    1510,
+    1505
+   ],
+   [
+    1545,
+    1529
+   ]
+  ]
+ },
+ "verification": {
+  "methode": "Le guide est la même orthophoto IGN que celle du rapport (délavée, nord en haut) : appariement SIFT global (≈ 2400 inliers) pour pré-recaler, puis 8 angles de bâtiments répartis sur toute la carte appariés par corrélation de patchs (corrélation ≥ 0,99) et contrôlés à l’oeil (vegétation écartée) ; affine à 6 paramètres moindres carrés.",
+  "echelle_m_par_px": 0.1411,
+  "rotation_deg": -0.49,
+  "ecart_gps_median_m": 4.4,
+  "remarque": "Écarts guide/GPS de 1 à 10 m en général (précision GPS annoncée 3 à 5 m) ; 3 valeurs aberrantes côté GPS : 11 (erreur annoncée 40 m), 17 (31 m) et PANO (19 m). Le guide est retenu pour les vues extérieures et le panorama ; les vues intérieures A à N n’existent que par leur GPS (indicatif)."
+ }
+}

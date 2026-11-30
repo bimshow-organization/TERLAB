@@ -1,0 +1,143 @@
+{
+ "cellule": "kairos",
+ "titre": "Kairos compacte (salle d’eau en façade, pièce en L)",
+ "largeurs": {
+  "T1s": 4.2,
+  "T1bis": 6.3,
+  "T2": 7.5
+ },
+ "profondeurCellule": 4.5,
+ "terrasse": 1.5,
+ "blocs": [
+  {
+   "nom": "Bât. A",
+   "lenAvant": 32.4,
+   "lenApres": 34.8,
+   "depthAvant": 10.51,
+   "depthApres": 7.8,
+   "deplacement": -1.2,
+   "logements": 19,
+   "axes": 373.95,
+   "terrasses": 124.65,
+   "parType": {
+    "T1bis 7.5×4.5": 1,
+    "T1s 4.2×4.5": 18
+   }
+  },
+  {
+   "nom": "Bât. B",
+   "lenAvant": 29.7,
+   "lenApres": 32.7,
+   "depthAvant": 10.5,
+   "depthApres": 7.8,
+   "deplacement": 1.5,
+   "logements": 21,
+   "axes": 426.6,
+   "terrasses": 142.2,
+   "parType": {
+    "T1s 4.2×4.5": 19,
+    "T1bis 7.5×4.5": 2
+   }
+  },
+  {
+   "nom": "Bât. A’ (sur parking)",
+   "lenAvant": 15.3,
+   "lenApres": 17.1,
+   "depthAvant": 10.51,
+   "depthApres": 7.5,
+   "deplacement": 0.9,
+   "logements": 8,
+   "axes": 160.65,
+   "terrasses": 53.55,
+   "parType": {
+    "T1s 4.2×4.5": 7,
+    "T1 6.3×4.5": 1
+   }
+  },
+  {
+   "nom": "Bât. B’ (sur parking)",
+   "lenAvant": 22.5,
+   "lenApres": 25.5,
+   "depthAvant": 10.5,
+   "depthApres": 7.5,
+   "deplacement": -1.5,
+   "logements": 12,
+   "axes": 283.5,
+   "terrasses": 126,
+   "parType": {
+    "T1 6.3×4.5": 6,
+    "T1s 4.2×4.5": 6
+   }
+  }
+ ],
+ "alertes": [
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "niveau": "RDC",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "niveau": "R+1",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "niveau": "R+2",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "niveau": "R+3",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "niveau": "RDC",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "niveau": "R+1",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "niveau": "R+2",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "niveau": "R+3",
+   "code": "NOYAU_DEPASSE",
+   "message": "Escalier dépasse la nouvelle profondeur de 0.8 m"
+  },
+  {
+   "bloc": "Bât. B",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 1/3 : [-9.96,6.69] → [-7.83,8.69]"
+  },
+  {
+   "bloc": "Bât. B",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 2/3 : [-0.15,10.27] → [-0.54,11.35]"
+  },
+  {
+   "bloc": "Bât. A",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 2/3 : [5.74,12.4] → [4.94,14.61]"
+  },
+  {
+   "bloc": "Bât. A",
+   "code": "CLOTURE_RECALEE",
+   "message": "coupe de cour 3/3 : [15.55,15.98] → [12.23,17.27]"
+  }
+ ]
+}

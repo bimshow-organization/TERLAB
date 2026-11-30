@@ -1,0 +1,294 @@
+{
+ "cellules": {
+  "H1": {
+   "T1s": {
+    "typo": "T1s",
+    "W": 5.7,
+    "D": 4.59,
+    "wN": 5.52,
+    "dN": 4.39,
+    "a": 2.52,
+    "bande": 1.8,
+    "sdbW": 1.7,
+    "terrW": 3.62,
+    "vie": 13.91,
+    "sdb": 3.06,
+    "shab": 16.72,
+    "terr": 6.52,
+    "appareils": [
+     {
+      "type": "douche",
+      "x": 0,
+      "y": 2.59,
+      "w": 0.9,
+      "d": 1.2,
+      "face": "W"
+     },
+     {
+      "type": "wc",
+      "x": 0,
+      "y": 3.84,
+      "w": 0.7,
+      "d": 0.4,
+      "face": "E"
+     },
+     {
+      "type": "lavabo",
+      "x": 1.25,
+      "y": 3.79,
+      "w": 0.45,
+      "d": 0.6,
+      "face": "E"
+     }
+    ],
+    "nonPoses": []
+   },
+   "T1": {
+    "typo": "T1",
+    "W": 8.7,
+    "D": 4.59,
+    "wN": 8.52,
+    "dN": 4.39,
+    "a": 2.52,
+    "bande": 1.8,
+    "sdbW": 2.2,
+    "terrW": 6.12,
+    "vie": 21.47,
+    "sdb": 3.96,
+    "shab": 25.18,
+    "terr": 11.02,
+    "appareils": [
+     {
+      "type": "douche",
+      "x": 0,
+      "y": 2.59,
+      "w": 0.9,
+      "d": 1.2,
+      "face": "N"
+     },
+     {
+      "type": "wc",
+      "x": 1.65,
+      "y": 3.69,
+      "w": 0.4,
+      "d": 0.7,
+      "face": "N"
+     },
+     {
+      "type": "lavabo",
+      "x": 1.05,
+      "y": 3.94,
+      "w": 0.6,
+      "d": 0.45,
+      "face": "S"
+     }
+    ],
+    "nonPoses": []
+   },
+   "T1bis": {
+    "typo": "T1bis",
+    "W": 10.5,
+    "D": 4.59,
+    "wN": 10.32,
+    "dN": 4.39,
+    "a": 2.52,
+    "bande": 1.8,
+    "sdbW": 2.4,
+    "terrW": 7.72,
+    "vie": 26.01,
+    "sdb": 4.32,
+    "shab": 30.08,
+    "terr": 13.9,
+    "appareils": [
+     {
+      "type": "douche",
+      "x": 0,
+      "y": 2.59,
+      "w": 0.9,
+      "d": 1.2,
+      "face": "N"
+     },
+     {
+      "type": "wc",
+      "x": 1.85,
+      "y": 2.59,
+      "w": 0.4,
+      "d": 0.7,
+      "face": "S"
+     },
+     {
+      "type": "lavabo",
+      "x": 1.8,
+      "y": 3.94,
+      "w": 0.6,
+      "d": 0.45,
+      "face": "S"
+     }
+    ],
+    "nonPoses": []
+   }
+  },
+  "H2": {
+   "T1s": {
+    "typo": "T1s",
+    "W": 4.2,
+    "D": 7.13,
+    "wN": 4.02,
+    "dN": 6.93,
+    "a": 4,
+    "bande": 2.86,
+    "sdbW": 1.7,
+    "terrW": 2.12,
+    "vie": 16.08,
+    "sdb": 4.86,
+    "shab": 20.69,
+    "terr": 6.06,
+    "appareils": [
+     {
+      "type": "douche",
+      "x": 0,
+      "y": 4.07,
+      "w": 0.9,
+      "d": 1.2,
+      "face": "N"
+     },
+     {
+      "type": "wc",
+      "x": 0.15,
+      "y": 6.23,
+      "w": 0.4,
+      "d": 0.7,
+      "face": "N"
+     },
+     {
+      "type": "lavabo",
+      "x": 1.1,
+      "y": 6.48,
+      "w": 0.6,
+      "d": 0.45,
+      "face": "S"
+     }
+    ],
+    "nonPoses": []
+   },
+   "T1": {
+    "typo": "T1",
+    "W": 5.1,
+    "D": 7.13,
+    "wN": 4.92,
+    "dN": 6.93,
+    "a": 4,
+    "bande": 2.86,
+    "sdbW": 2.2,
+    "terrW": 2.52,
+    "vie": 19.68,
+    "sdb": 6.29,
+    "shab": 25.72,
+    "terr": 7.21,
+    "appareils": [
+     {
+      "type": "douche",
+      "x": 0,
+      "y": 4.07,
+      "w": 0.9,
+      "d": 1.2,
+      "face": "N"
+     },
+     {
+      "type": "wc",
+      "x": 0.15,
+      "y": 6.23,
+      "w": 0.4,
+      "d": 0.7,
+      "face": "N"
+     },
+     {
+      "type": "lavabo",
+      "x": 1.6,
+      "y": 6.48,
+      "w": 0.6,
+      "d": 0.45,
+      "face": "S"
+     }
+    ],
+    "nonPoses": []
+   },
+   "T1bis": {
+    "typo": "T1bis",
+    "W": 6.3,
+    "D": 7.13,
+    "wN": 6.12,
+    "dN": 6.93,
+    "a": 4,
+    "bande": 2.86,
+    "sdbW": 2.4,
+    "terrW": 3.52,
+    "vie": 24.48,
+    "sdb": 6.86,
+    "shab": 31.09,
+    "terr": 10.07,
+    "appareils": [
+     {
+      "type": "douche",
+      "x": 0,
+      "y": 4.07,
+      "w": 0.9,
+      "d": 1.2,
+      "face": "N"
+     },
+     {
+      "type": "wc",
+      "x": 1.85,
+      "y": 4.07,
+      "w": 0.4,
+      "d": 0.7,
+      "face": "S"
+     },
+     {
+      "type": "lavabo",
+      "x": 0,
+      "y": 6.48,
+      "w": 0.6,
+      "d": 0.45,
+      "face": "S"
+     }
+    ],
+    "nonPoses": []
+   }
+  }
+ },
+ "comparaison": [
+  {
+   "nom": "Étroite (ind V2)",
+   "facadeCumulee": 218.7,
+   "profondeurLame": 9,
+   "empriseLogements": 656.1,
+   "shab": 0,
+   "terrasses": 311.85
+  },
+  {
+   "nom": "Kairos compacte",
+   "facadeCumulee": 276.6,
+   "profondeurLame": 7.8,
+   "empriseLogements": 719.16,
+   "shab": 0,
+   "terrasses": 398.7
+  },
+  {
+   "nom": "Hybride H1",
+   "facadeCumulee": 377.4,
+   "profondeurLame": 6.39,
+   "empriseLogements": 803.86,
+   "shab": 1102.5,
+   "terrasses": 444.84
+  },
+  {
+   "nom": "Hybride H2",
+   "facadeCumulee": 264.6,
+   "profondeurLame": 8.93,
+   "empriseLogements": 787.63,
+   "shab": 1307.81,
+   "terrasses": 383.68
+  }
+ ]
+}

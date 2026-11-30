@@ -1,0 +1,424 @@
+{
+ "date": "2026-11-30",
+ "programme": {
+  "shab": 1065,
+  "communsSF": 123,
+  "annexesHorsSF": 79,
+  "terrasses": 240
+ },
+ "cellules": {
+  "etroite": {
+   "titre": "étroite (sans entrée, salle d’eau côté coursive)",
+   "calculee": 1112.2,
+   "dessinee": 1111.3,
+   "geo": {
+    "logements": 60,
+    "parType": {
+     "T1bis": 3,
+     "T1s": 50,
+     "T1": 7
+    },
+    "axes": 1246.6,
+    "sdpLogements": 1202.8,
+    "terrasses": 353.3,
+    "coursives": 505.3,
+    "emprise": 802,
+    "longueur": 90.3,
+    "blocs": [
+     {
+      "nom": "Bât. A",
+      "len": 28.8,
+      "depth": 9,
+      "nlev": 4,
+      "logements": 19
+     },
+     {
+      "nom": "Bât. B",
+      "len": 25.8,
+      "depth": 9,
+      "nlev": 4,
+      "logements": 21
+     },
+     {
+      "nom": "Bât. A’ (sur parking)",
+      "len": 14.4,
+      "depth": 8.7,
+      "nlev": 4,
+      "logements": 8
+     },
+     {
+      "nom": "Bât. B’ (sur parking)",
+      "len": 21.3,
+      "depth": 8.7,
+      "nlev": 4,
+      "logements": 12
+     }
+    ]
+   },
+   "types": {
+    "T1s": {
+     "libelle": "T1 16 m²",
+     "largeurAxes": 3.3,
+     "nette": 16.66,
+     "dessinee": 16.63,
+     "piece": 12.98,
+     "terrasse": 4.68
+    },
+    "T1": {
+     "libelle": "T1 25 m²",
+     "largeurAxes": 5.1,
+     "nette": 26.46,
+     "dessinee": 26.49,
+     "piece": 21.7,
+     "terrasse": 7.38
+    },
+    "T1bis": {
+     "libelle": "T1 bis 30 m²",
+     "largeurAxes": 6,
+     "nette": 31.31,
+     "dessinee": 31.44,
+     "piece": 26.65,
+     "terrasse": 8.73
+    }
+   }
+  },
+  "kairos": {
+   "titre": "Kairos compacte (salle d’eau en façade, pièce en L)",
+   "calculee": 1111.9,
+   "dessinee": 1110.1,
+   "geo": {
+    "logements": 60,
+    "parType": {
+     "T1bis": 3,
+     "T1s": 50,
+     "T1": 7
+    },
+    "axes": 1244.7,
+    "sdpLogements": 1189.4,
+    "terrasses": 446.4,
+    "coursives": 634.6,
+    "emprise": 846,
+    "longueur": 110.1,
+    "blocs": [
+     {
+      "nom": "Bât. A",
+      "len": 34.8,
+      "depth": 7.8,
+      "nlev": 4,
+      "logements": 19
+     },
+     {
+      "nom": "Bât. B",
+      "len": 32.7,
+      "depth": 7.8,
+      "nlev": 4,
+      "logements": 21
+     },
+     {
+      "nom": "Bât. A’ (sur parking)",
+      "len": 17.1,
+      "depth": 7.5,
+      "nlev": 4,
+      "logements": 8
+     },
+     {
+      "nom": "Bât. B’ (sur parking)",
+      "len": 25.5,
+      "depth": 7.5,
+      "nlev": 4,
+      "logements": 12
+     }
+    ]
+   },
+   "types": {
+    "T1s": {
+     "libelle": "T1 16 m²",
+     "largeurAxes": 4.2,
+     "nette": 16.79,
+     "dessinee": 16.74,
+     "piece": 12.59,
+     "terrasse": 6.03
+    },
+    "T1": {
+     "libelle": "T1 25 m²",
+     "largeurAxes": 6.3,
+     "nette": 25.72,
+     "dessinee": 25.76,
+     "piece": 21.39,
+     "terrasse": 9.18
+    },
+    "T1bis": {
+     "libelle": "T1 bis 30 m²",
+     "largeurAxes": 7.5,
+     "nette": 30.78,
+     "dessinee": 30.92,
+     "piece": 26.55,
+     "terrasse": 10.98
+    }
+   }
+  }
+ },
+ "methodes": [
+  {
+   "id": "programme",
+   "titre": "Programme v2 SEMAC (somme des surfaces cibles)",
+   "shab": 1065,
+   "fiable": "référence"
+  },
+  {
+   "id": "calculee",
+   "titre": "Cellule type calculée (largeur aux axes − séparatif 0,18 ; profondeur − façades 0,20 ; − cloisons et gaine)",
+   "shab": 1112.2,
+   "fiable": "oui, sous réserve des épaisseurs de murs"
+  },
+  {
+   "id": "dessinee",
+   "titre": "Cellule type dessinée, pièces mesurées (salle d’eau + pièce à vivre − gaine)",
+   "shab": 1111.3,
+   "fiable": "oui"
+  },
+  {
+   "id": "axes",
+   "titre": "Géométrie du projet BVE aux axes (largeur × profondeur des travées)",
+   "shab": 1246.6,
+   "fiable": "non : murs comptés"
+  },
+  {
+   "id": "moteur",
+   "titre": "Moteur de cellules houseg (planche)",
+   "shab": 1171,
+   "fiable": "4 cellules composées sur 60 : les studios < 20 m² ne sont pas dans ses recettes (repli « séjour unique »)"
+  },
+  {
+   "id": "note1611",
+   "titre": "Note du 16/11, scénario 3 (largeurs 2,70 aux axes)",
+   "shab": 1049,
+   "fiable": "non : 50 cellules sur 57 non composées, B’ non rétréci, surfaces aux axes"
+  }
+ ],
+ "sdp": [
+  {
+   "id": "ratio",
+   "titre": "Ratio BVE : (SHAB moteur + SU annexes) / 0,82",
+   "sdp": 1718.1
+  },
+  {
+   "id": "nus",
+   "titre": "Logements au nu intérieur des façades (largeur aux axes × (profondeur − 0,20)) + annexes × 1,10 (murs)",
+   "sdp": 1464.1
+  },
+  {
+   "id": "nette",
+   "titre": "SHAB dessinée × 1,08 (cloisons, gaines, séparatifs) + annexes × 1,10",
+   "sdp": 1461.5
+  }
+ ],
+ "ind1": {
+  "logements": 48,
+  "parType": {
+   "T2": 3,
+   "T1s": 44,
+   "T1bis": 1
+  },
+  "axes": 1081.7,
+  "sdpLogements": 1044,
+  "terrasses": 564.3,
+  "coursives": 450.9,
+  "emprise": 1049.4,
+  "longueur": 99.9,
+  "blocs": [
+   {
+    "nom": "Bât. A",
+    "len": 32.4,
+    "depth": 10.51,
+    "nlev": 4,
+    "logements": 19
+   },
+   {
+    "nom": "Bât. B",
+    "len": 29.7,
+    "depth": 10.5,
+    "nlev": 4,
+    "logements": 21
+   },
+   {
+    "nom": "Bât. A’ (sur parking)",
+    "len": 15.3,
+    "depth": 10.51,
+    "nlev": 4,
+    "logements": 8
+   },
+   {
+    "nom": "Bât. B’ (sur parking)",
+    "len": 22.5,
+    "depth": 10.5,
+    "nlev": 4,
+    "logements": null,
+    "sansComposition": true
+   }
+  ]
+ },
+ "annexesSU": 237.5,
+ "niveaux": [
+  {
+   "bloc": "Bât. A",
+   "level": "RDC",
+   "T1s": 0,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 0,
+   "sdpLogements": 0,
+   "terrasses": 0
+  },
+  {
+   "bloc": "Bât. A",
+   "level": "R+1",
+   "T1s": 5,
+   "T1": 0,
+   "T1bis": 1,
+   "shabNette": 114.6,
+   "sdpLogements": 123.8,
+   "terrasses": 33.8
+  },
+  {
+   "bloc": "Bât. A",
+   "level": "R+2",
+   "T1s": 7,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 116.4,
+   "sdpLogements": 127.1,
+   "terrasses": 34.6
+  },
+  {
+   "bloc": "Bât. A",
+   "level": "R+3",
+   "T1s": 6,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 99.8,
+   "sdpLogements": 108.9,
+   "terrasses": 29.7
+  },
+  {
+   "bloc": "Bât. B",
+   "level": "RDC",
+   "T1s": 0,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 0,
+   "sdpLogements": 0,
+   "terrasses": 0
+  },
+  {
+   "bloc": "Bât. B",
+   "level": "R+1",
+   "T1s": 6,
+   "T1": 0,
+   "T1bis": 1,
+   "shabNette": 131.2,
+   "sdpLogements": 141.9,
+   "terrasses": 38.7
+  },
+  {
+   "bloc": "Bât. B",
+   "level": "R+2",
+   "T1s": 6,
+   "T1": 0,
+   "T1bis": 1,
+   "shabNette": 131.2,
+   "sdpLogements": 141.9,
+   "terrasses": 38.7
+  },
+  {
+   "bloc": "Bât. B",
+   "level": "R+3",
+   "T1s": 7,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 116.4,
+   "sdpLogements": 127.1,
+   "terrasses": 34.6
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "level": "RDC",
+   "T1s": 0,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 0,
+   "sdpLogements": 0,
+   "terrasses": 0
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "level": "R+1",
+   "T1s": 3,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 49.9,
+   "sdpLogements": 54.5,
+   "terrasses": 14.8
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "level": "R+2",
+   "T1s": 3,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 49.9,
+   "sdpLogements": 54.5,
+   "terrasses": 14.8
+  },
+  {
+   "bloc": "Bât. A’ (sur parking)",
+   "level": "R+3",
+   "T1s": 1,
+   "T1": 1,
+   "T1bis": 0,
+   "shabNette": 43.1,
+   "sdpLogements": 46.2,
+   "terrasses": 12.6
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "level": "RDC",
+   "T1s": 0,
+   "T1": 0,
+   "T1bis": 0,
+   "shabNette": 0,
+   "sdpLogements": 0,
+   "terrasses": 25.2
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "level": "R+1",
+   "T1s": 2,
+   "T1": 2,
+   "T1bis": 0,
+   "shabNette": 86.2,
+   "sdpLogements": 92.4,
+   "terrasses": 25.2
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "level": "R+2",
+   "T1s": 2,
+   "T1": 2,
+   "T1bis": 0,
+   "shabNette": 86.2,
+   "sdpLogements": 92.4,
+   "terrasses": 25.2
+  },
+  {
+   "bloc": "Bât. B’ (sur parking)",
+   "level": "R+3",
+   "T1s": 2,
+   "T1": 2,
+   "T1bis": 0,
+   "shabNette": 86.2,
+   "sdpLogements": 92.4,
+   "terrasses": 25.2
+  }
+ ]
+}

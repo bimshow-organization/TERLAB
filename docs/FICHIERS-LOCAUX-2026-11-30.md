@@ -15,3 +15,5 @@
 - 8 Mo  `docs/etudes/grandcanal-sidr/report/v5/rapport-v5.html`
 - 8 Mo  `docs/etudes/grandcanal-sidr/report/v6/rapport-v6.html`
 - 9 Mo  `docs/etudes/grandcanal-sidr/src/_cache/lidar_pts.bin`
+- 23 Mo  `docs/etudes/fjt-bh513/report-ind1/rapport-ind1.pdf`
+- 18 Mo  `docs/etudes/fjt-bh513/report-indv2/rapport-indv2.pdf`

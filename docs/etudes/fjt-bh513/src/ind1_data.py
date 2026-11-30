@@ -5,7 +5,7 @@ import json, os, re, base64, struct, math
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ETU = os.path.dirname(HERE)
-OUT = os.path.join(ETU, 'report-ind1'); OLD = os.path.join(ETU, 'report')
+OUT = os.environ.get('FJT_OUT', os.path.join(ETU, 'report-ind1')); OLD = os.path.join(ETU, 'report')
 PL = os.environ.get('FJT_PLANCHE', 'C:/GITHUB/code-runner/docs/bve-pro/planches/standre-bh513-fjt-final')
 
 sep = lambda x: '{:,.0f}'.format(x).replace(',', ' ')

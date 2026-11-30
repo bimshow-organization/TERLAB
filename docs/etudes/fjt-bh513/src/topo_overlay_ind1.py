@@ -61,7 +61,7 @@ def build(out_svg, W=150.0, H=118.0):
     for x, z, ang, lv in labels: LAB.append('<text x="%.2f" y="%.2f" font-size="2.7" font-weight="700" fill="#fff" text-anchor="middle" dominant-baseline="central" transform="rotate(%.1f %.2f %.2f)" style="%s;stroke-width:0.8px">%d m NGR</text>' % (x, z, ang, x, z, HALO, lv))
     # assiette, lames
     E.append('<polygon points="%s" fill="none" stroke="#000" stroke-opacity=".6" stroke-width="1.5"/><polygon points="%s" fill="none" stroke="#ff8a1f" stroke-width="0.8"/>' % (' '.join('%.2f,%.2f' % tuple(p) for p in D.LOT), ' '.join('%.2f,%.2f' % tuple(p) for p in D.LOT)))
-    for bl in D.BLOCKS: E.append('<polygon points="%s" fill="#fff" fill-opacity="0.18" stroke="#fff" stroke-width="0.3"/>' % ' '.join('%.2f,%.2f' % tuple(p) for p in bl['fp']))
+    # lames du projet masquées (rapport diffusé au client : cartes PPRN et topographie sans implantation)
     E += LAB
     # points cotés : sommets de l'assiette + accès
     pts = [('s', p) for p in corners(D.LOT)] + [('a', tuple(x['p'])) for x in D.Q.get('acc', [])]

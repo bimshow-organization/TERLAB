@@ -20,7 +20,7 @@ Minima internes de la planche (ceux que le générateur s'impose) : chambre 9 m�
 | `logement.surface_cible.T1bis.LLTS` | collectif | cible 30 m² | 32.17 | T1bis : SHAB moyenne 32.17 m² sur 7 logements, +7 % par rapport au cahier (cible du programme : 30 m²) | p. 6 1.4 |
 | `logement.surface_cible.T2B.LLTS` | collectif | cible 50 m² | 46.17 | T2 : SHAB moyenne 46.17 m² sur 3 logements, -8 % par rapport au cahier (cible du programme : 46 m²) | p. 6 1.4 |
 | `grands_logements.dernier_etage.interdit` |  | interdit True | 1 | plus grands logements (T2) au dernier étage : 1 (Bât. A/301-T2) | p. 6 1.4 |
-| `stationnement.places_par_logement` |  | cible 1 places | 0.52 | 31 places pour 60 logements = 0.52/logt ; le programme compte 34 places : FJT 21 (programme (60 logts × 0.3334)); Pôle MLE 7 (estimation); Micro-crèche 6 (estimation). Le cahier dit 1 place/logt (dérogation logement social) ; un FJT relève d'un autre ratio, à faire trancher par la SEMAC | p. 10 2.5 |
+| `stationnement.places_par_logement` |  | cible 1 places | 0.52 | 31 places pour 60 logements = 0.52/logt ; le programme compte 34 places : FJT 21 (programme (60 logts × 0.3334)); Pôle MLE 7 (estimation); Micro-crèche 6 (estimation). Le cahier dit 1 place/logt (dérogation logement social) ; un FJT relève d'un autre ratio, à faire trancher par le bailleur | p. 10 2.5 |
 | `local_entretien.surface.min` | au moins un par groupe de bâtiments | min 9 m² | 5 | local entretien « Local entretien » 5 m² | p. 12 2.9 |
 | `cuisine.largeur.min` |  | min 2.12 m | 1.67 | T2 cuisine, plus petite dimension = 1.67 | p. 14 3) Cuisine |
 | `chambre.principale.surface.min` |  | min 12 m² | 11.7 | T2 chambre principale = 11.7 | p. 15 3) Chambre |

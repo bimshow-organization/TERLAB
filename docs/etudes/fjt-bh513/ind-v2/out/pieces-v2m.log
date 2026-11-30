@@ -1,0 +1,27 @@
+[pieces-projet] éditeur ouvert (port 50962, gpu msedge), scénario v1
+[pieces-projet] projet p_fjtbh513v2m · scénario v1 · lot l_BH0513_FJT · config liée : tools/city/sonde-bve-collectif.fjt-bh513-v2.json · sortie C:\GITHUB\code-runner\docs\bve-pro\planches\standre-bh513-fjt-v2m
+[pieces-projet] ALERTES 1 place(s) PMR requise(s) non placée(s) : aucune rangée assez longue | l'accès ne rejoint aucune allée sans traverser une place ou sortir du polygone | 1 place(s) PMR pour 2 requise(s) sur l’opération
+[pieces-projet] variante v1 · logements 60 · places 28/21 · blocs 4
+[pieces-projet] SHOT 08-v1-iso — Scénario v1 · FJT Mille Roches — indice V2 (programme SEMAC du 30/11, cellule mixte : T1 hybrides H2, T1 25 et T1 bis en cellule étroite) · vue depuis le sud-ouest
+[pieces-projet] SHOT 09-best-ensemble — Scénario retenu · ensemble
+[pieces-projet] SHOT 10-best-rue — Scénario retenu · vue basse depuis le chemin
+[pieces-projet] SHOT 11-coupe-ab — Coupe A-B
+[pieces-projet] SHOT 12-coupe-cd — Coupe C-D
+[pieces-projet] couloirs protégés CF 2 h : aucun 
+[pieces-projet] allées piétonnes 44 m, 44 m, 43 m, 40 m, 42 m, 30 m, 31 m, 36 m, 33 m, 30 m, 22 m, 15 m · passages piétons 0 · contrôle OK (aucune allée sur une place, un bâtiment ou sous une voie)
+[pieces-projet] arbres replantés écartés des allées : 2
+[pieces-projet] compromis portillon résidents : dénivelé actuel 1.48 m (rampe 32.4 m, 2 paliers) ; meilleur déplacement 10 m → 1.33 m 
+[pieces-projet] clôtures : 4 ops, 133.22 m (net 126.22 m) · 2 espaces extérieurs, 2083.5 m² · ["cour-residents 1365 m²","equipement 718 m²"] · verdicts op23:ok op24:ok op25:ok op27:warn
+[pieces-projet] cheminements ok Toutes les entrées (16) sont desservies depuis leur accès. | ok Accès indépendants : aucun cheminement ne traverse l’espace d’un autre usage. | ok Allées piétonnes distinctes de la voie et des places : aucune ne passe sur une place de stationnement ni sous une voie. | info Accès direct depuis la rue (bataille sur voie) : Stationnement 3 (3 pl.). | info Escalier(s) dans la partie clôturée, traités en issue de secours : Bât. A · escalier.
+[pieces-projet] parcours PMR : 60 logements, distance max 67.62 m, non atteints 0 , flux ascenseur RDC→R+1 57 , pente max allées 13
+[pieces-projet] circulations opération : conformes · 60 logements · ok CIRC_OP_LOGEMENTS_ATTEINTS, ok CIRC_OP_COURSIVES_ESCALIER, ok CIRC_OP_PAS_DE_TRONCON_ISOLE, warn CIRC_OP_LARGEUR, ok CIRC_OP_SURFACES_CONTINUES, ok ASCENSEUR_REQUIS, ok PMR_PENTES · distance max 64.76 m · tronçon le plus chargé Bât. A RDC palier-3 → escalier-5 27
+[pieces-projet] accès (chaleur) : ok ACCES_VEHICULES, warn ACCES_CUL_DE_SAC, ok ACCES_CONFLIT_PIETON_VEHICULE, ok ACCES_TRAVERSEE_NON_MARQUEE, warn ACCES_LIAISON_PIETONNE_ESTIMEE, ok ACCES_LOGEMENTS · places 23/28 · approche max 52.55 m · marche max 37.91 m
+[pieces-projet] libellés du plan RDC : {"n":53,"deplaces":36,"reperes":0,"conflits":[],"omis":0} · collisions résiduelles 0 | plan des cheminements : {"n":69,"deplaces":50,"reperes":0,"conflits":[],"omis":0} · collisions résiduelles 0
+[pieces-projet] dessins 50 pièces
+[pieces-projet] logements réels ["T1s 50/50 ok, SHAB moy 20.8","T1bis 0/3 ok, SHAB moy 30.7","T1 0/7 ok, SHAB moy 26.6"]
+[pieces-projet] jardin tropical-dense {"mineral":141.42,"pelouse":230.74,"massif":1195.28} 562 arbustes 19 arbres 
+[pieces-projet] glb {"bytes":14230100,"r":110,"meshes":324,"instances":228,"tris":320985,"terrain":4,"skipped":10,"clipped":26,"detailMeshes":48,"detailBoxes":1817,"toits":4,"blocsDetailles":["Bât. A","Bât. B","Bât. A’ (sur parking)","Bât. B’ (sur parking)"],"clotures":{"ops":4,"boites":1818,"maillages":6},"jardin":{"sols":3,"trisSol":12057,"arbustes":562,"trisArbustes":84348,"arbres":19,"trisArbres":17332},"terrainSol":{"surfaces":13865,"sommetsAbaisses":16864,"triangles":117840}}
+[pieces-projet] libellés du plan de masse : {"n":68,"deplaces":44,"reperes":0,"conflits":[],"omis":0} · collisions résiduelles 0
+[pieces-projet] terminé : C:\GITHUB\code-runner\docs\bve-pro\planches\standre-bh513-fjt-v2m · pièces : 50 dessins
+[pieces-projet] erreurs de la page : Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: the server responded with a status of 404 (Not Found) | Failed to load resource: the server responded with a status of 404 (Not Found)
+DONE C:\GITHUB\code-runner\docs\bve-pro\planches\standre-bh513-fjt-v2m

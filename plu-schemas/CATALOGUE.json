@@ -8,7 +8,7 @@
   "communes": [
     {
       "insee": "97416",
-      "commune": "Le Port",
+      "commune": "Saint-Pierre",
       "pdf": "97416_reglement_20240625.pdf",
       "total_pages": 227,
       "schemas_classified": 3,
@@ -24,7 +24,7 @@
           "score": 10,
           "titre_detecte": "3.2 - règlement hauteur sur limite séparative hauteur sur limite séparative",
           "article_detecte": "",
-          "image_path": "97416_le-port\\implantation\\p0030_implantation_s10.jpg"
+          "image_path": "97416_saint-pierre\\implantation\\p0030_implantation_s10.jpg"
         },
         {
           "page": 125,
@@ -32,7 +32,7 @@
           "score": 7,
           "titre_detecte": "3.2 - règlement dès lors que la norme de stationnement est exprimée par tranche, la place de stationnement est comptabil",
           "article_detecte": "article uf6",
-          "image_path": "97416_le-port\\stationnement\\p0125_stationnement_s7.jpg"
+          "image_path": "97416_saint-pierre\\stationnement\\p0125_stationnement_s7.jpg"
         },
         {
           "page": 227,
@@ -40,9 +40,10 @@
           "score": 17,
           "titre_detecte": "3.2 - règlement vérification de la surface minimale de pleine terre : *un minimum de surface plantée de pleine terre est",
           "article_detecte": "",
-          "image_path": "97416_le-port\\cbs_biotope\\p0227_cbs_biotope_s17.jpg"
+          "image_path": "97416_saint-pierre\\cbs_biotope\\p0227_cbs_biotope_s17.jpg"
         }
       ]
     }
-  ]
+  ],
+  "correction": "2026-11-19 : le dossier s'appelait 97416_le-port à tort ; le PDF est le règlement de Saint-Pierre (INSEE 97416). Le Port = 97407."
 }
